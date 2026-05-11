@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============ SEO ============ -->
+  <title>AutoEdge — Independent reviews of algorithmic trading bots</title>
+  <meta name="description" content="47 trading bots reviewed across stocks, crypto, and prediction markets. Graded S-F by transparent methodology. Free, independent, no affiliate-padded scores.">
+  <meta name="keywords" content="algorithmic trading bot, trading bot review, crypto trading bot, stock trading bot, automated trading, 3commas review, cryptohopper review, prediction market bot">
+  <meta name="author" content="AutoEdge">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/">
+  <meta property="og:title" content="AutoEdge — Independent reviews of algorithmic trading bots">
+  <meta property="og:description" content="47 trading bots graded S-F across stocks, crypto, prediction markets. Methodology disclosed. No paid placements.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AutoEdge — Independent reviews of algorithmic trading bots">
+  <meta name="twitter:description" content="47 trading bots graded S-F across stocks, crypto, prediction markets. Methodology disclosed.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "AutoEdge",
+    "url": "https://autoedge-marketing.vercel.app",
+    "description": "Independent review and comparison directory for algorithmic trading bots across stocks, crypto, and prediction markets.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <link rel="alternate" type="application/rss+xml" title="AutoEdge Research RSS" href="https://autoedge-marketing.vercel.app/blog/rss.xml">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo">
+        <span class="logo-dot"></span>
+        AutoEdge
+      </a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="#bots" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-eyebrow animate-in">
+        Independent · Updated weekly · 47 bots reviewed
+      </div>
+      <h1 class="animate-in delay-1">
+        Find the trading bot that <em>actually works.</em>
+      </h1>
+      <p class="hero-sub animate-in delay-2">
+        Across stocks, crypto, and prediction markets — 47 bots graded S to F on a transparent methodology.
+        No paid placements. No sponsored reviews.
+      </p>
+      <div class="hero-actions animate-in delay-3">
+        <a href="#bots" class="btn btn-primary">
+          Browse all 47 bots
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="/how-it-works" class="btn btn-secondary">
+          See the methodology
+        </a>
+      </div>
+
+      <div class="hero-stats animate-in delay-4">
+        <div class="hero-stat">
+          <span class="hero-stat-value">47</span>
+          <span class="hero-stat-label">Bots reviewed</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value">3</span>
+          <span class="hero-stat-label">Markets covered</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value violet">$0</span>
+          <span class="hero-stat-label">Affiliate revenue</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-value">7d</span>
+          <span class="hero-stat-label">Review refresh</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ TOP BOTS PREVIEW ============ -->
+  <section id="bots" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">/ Top picks this week</div>
+        <h2>Watch <em>the grades shift</em> as bots evolve.</h2>
+        <p class="section-sub">
+          Three markets. One grade-S bot in each. Methodology refreshed weekly when new features ship or strategies break.
+        </p>
+      </div>
+
+      <div class="bot-grid">
+        <div class="bot-card">
+          <span class="bot-tag stocks">Stocks · Grade S</span>
+          <h3 class="bot-title">QuantConnect — open-source backtesting with live IBKR / Alpaca routing</h3>
+          <div class="bot-meta">
+            <span>Score <span class="num">94/100</span></span>
+            <span>Free tier</span>
+          </div>
+        </div>
+        <div class="bot-card">
+          <span class="bot-tag crypto">Crypto · Grade S</span>
+          <h3 class="bot-title">Hummingbot — open-source market-making for CEX and DEX, audited code</h3>
+          <div class="bot-meta">
+            <span>Score <span class="num">91/100</span></span>
+            <span>Free</span>
+          </div>
+        </div>
+        <div class="bot-card">
+          <span class="bot-tag pm">Prediction · Grade A</span>
+          <h3 class="bot-title">Polymarket Trader CLI — open-source maker/taker on Polygon, MIT licensed</h3>
+          <div class="bot-meta">
+            <span>Score <span class="num">86/100</span></span>
+            <span>Free</span>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin-top: 24px; color: var(--text-muted); font-size: 14px;">
+        See all 47 reviews:
+        <a href="/reviews/stocks/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">Stocks (12)</a> ·
+        <a href="/reviews/crypto/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">Crypto (24)</a> ·
+        <a href="/reviews/prediction-markets/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">Prediction markets (11)</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section id="how" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">/ How we review</div>
+        <h2>Filter <em>marketing claims</em> down to verifiable facts.</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Document the strategy</h3>
+          <p>
+            Every reviewed bot must publicly disclose its core strategy class — market-making, grid, DCA, momentum, arbitrage, signal-following. Closed-box "AI strategies" automatically fail the methodology check.
+          </p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Score five dimensions</h3>
+          <p>
+            Strategy transparency, fee structure, audit trail, custody model, and community trust each contribute 20% to the composite. No single dimension can be hidden.
+          </p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Grade S through F</h3>
+          <p>
+            S = 90+, A = 75–89, B = 60–74, C = 45–59, D = 30–44, F = below 30 or any disqualifying flag (rug-pull history, anonymous custody, unverifiable claims).
+          </p>
+        </div>
+      </div>
+
+      <div class="grades">
+        <span class="grade s">S · 90+</span>
+        <span class="grade a">A · 75–89</span>
+        <span class="grade b">B · 60–74</span>
+        <span class="grade c">C · 45–59</span>
+        <span class="grade d">D · 30–44</span>
+        <span class="grade f">F · &lt;30 or flagged</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ METHODOLOGY ============ -->
+  <section id="methodology" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">/ Methodology</div>
+        <h2>Show the <em>math</em>. Show the limits.</h2>
+        <p class="section-sub">
+          Most bot review sites take affiliate commissions and rank by payout. Ours doesn't. Here's exactly what goes into a grade — and where we still have gaps.
+        </p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-block">
+          <h3>Five-dimension score</h3>
+          <code>Score = (Transparency + Fees + Audit + Custody + Trust) ÷ 5</code>
+          <ul>
+            <li>Each dimension is 0–100, contributing 20% to the composite</li>
+            <li>Any single dimension below 20 caps total at 50 (grade C)</li>
+            <li>Disqualifying flags override the score entirely</li>
+            <li>Source data: bot docs, exchange filings, community reports</li>
+          </ul>
+        </div>
+
+        <div class="method-block">
+          <h3>Disqualifying flags</h3>
+          <p style="color: var(--text-muted); font-size: 14px;">
+            A bot fails (grade F) regardless of score if any of these are present:
+          </p>
+          <ul>
+            <li><strong style="color:var(--text)">🚩 Anonymous team</strong> — no doxxed founders or company entity</li>
+            <li><strong style="color:var(--text)">🚩 Custody required</strong> — bot holds user funds (not API-key based)</li>
+            <li><strong style="color:var(--text)">🚩 Rug-pull history</strong> — prior bot abandoned with funds</li>
+            <li><strong style="color:var(--text)">🚩 Guaranteed returns</strong> — marketing claims fixed % returns</li>
+          </ul>
+        </div>
+
+        <div class="method-block">
+          <h3>Category-specific signals</h3>
+          <p style="color: var(--text-muted); font-size: 14px;">
+            Each market has unique evaluation criteria:
+          </p>
+          <ul>
+            <li><strong style="color:var(--text)">📈 Stocks</strong> — broker integration depth, PDT-rule handling</li>
+            <li><strong style="color:var(--text)">⚡ Crypto</strong> — exchange list, gas-fee economics, MEV protection</li>
+            <li><strong style="color:var(--text)">🎯 Prediction</strong> — settlement automation, liquidity routing</li>
+          </ul>
+        </div>
+
+        <div class="method-block warn">
+          <h3>What we don't do (yet)</h3>
+          <p style="color: var(--text-muted); font-size: 14px;">
+            Transparent about our gaps:
+          </p>
+          <ul>
+            <li>We don't run live bots ourselves — scoring is methodology-based, not performance-based</li>
+            <li>No P&L verification — most bots don't publish auditable track records</li>
+            <li>Grade refresh weekly, but breaking changes (exploits, rugs) may lag 1–7 days</li>
+            <li>Korean / Japanese / Chinese bot ecosystems underrepresented (English-language source bias)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMPARISON ============ -->
+  <section class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">/ Why us</div>
+        <h2>Not the only bot review site. <em>Just the independent one.</em></h2>
+      </div>
+
+      <p style="text-align:center; color:var(--text-muted); font-size:14px; margin: 0 0 24px;">
+        Comparing specific bots? Read our
+        <a href="/vs-3commas" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">3Commas review</a>,
+        <a href="/vs-cryptohopper" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">Cryptohopper review</a>, or
+        <a href="/vs-tradingview" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">TradingView strategies</a>.
+      </p>
+
+      <div class="compare-wrap">
+        <div class="compare-wrap-scroll">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th class="ours">AutoEdge</th>
+                <th>Affiliate review blogs</th>
+                <th>YouTube reviewers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Methodology disclosed</td>
+                <td class="ours check">Yes, public</td>
+                <td class="x">No</td>
+                <td class="x">No</td>
+              </tr>
+              <tr>
+                <td>Failing grades allowed</td>
+                <td class="ours check">Yes (8 F-grades)</td>
+                <td class="x">Rarely</td>
+                <td class="partial">Sometimes</td>
+              </tr>
+              <tr>
+                <td>Affiliate-free</td>
+                <td class="ours check">$0 received</td>
+                <td class="x">Primary revenue</td>
+                <td class="partial">Often disclosed</td>
+              </tr>
+              <tr>
+                <td>Disqualifying flags</td>
+                <td class="ours check">4 hard flags</td>
+                <td class="x">No</td>
+                <td class="x">No</td>
+              </tr>
+              <tr>
+                <td>Update frequency</td>
+                <td class="ours check">Weekly</td>
+                <td class="partial">When paid</td>
+                <td class="partial">Per video</td>
+              </tr>
+              <tr>
+                <td>Cost</td>
+                <td class="ours check">Free</td>
+                <td class="check">Free</td>
+                <td class="check">Free</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">/ FAQ</div>
+        <h2>Ask the <em>obvious questions.</em></h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Should I just pick the #1 graded bot and run it?</summary>
+          <p>
+            No. A high grade means the bot meets our methodology bar — transparent strategy, fair fees, audit trail, non-custodial, trusted team. It does <em>not</em> mean the strategy will be profitable for your account, your market, or your timing. Use the grade to filter out the bottom half; do your own due diligence on the rest.
+          </p>
+        </details>
+        <details>
+          <summary>How is this different from CryptoHopper / 3Commas review blogs?</summary>
+          <p>
+            Most bot review blogs take affiliate commissions from the bots they review — typically 30–50% of the bot's subscription fee for each referred user. That creates an obvious incentive to score every bot highly. We don't accept affiliate payments. Eight of the 47 bots in our database are graded F.
+          </p>
+        </details>
+        <details>
+          <summary>Do you run the bots yourselves to verify they work?</summary>
+          <p>
+            No. Live-fund verification is expensive, slow, and not reproducible — every reviewer's results depend on their entry timing, market conditions, and capital. We instead grade on <em>methodology</em>: is the strategy disclosed? Are the fees fair? Is the team doxxed? Is the code audited? Those questions have factual answers; "is this profitable" doesn't.
+          </p>
+        </details>
+        <details>
+          <summary>Why letter grades instead of stars or 1-100?</summary>
+          <p>
+            Stars are too coarse (5 buckets) and 1-100 is too fine (false precision — what's the difference between an 84 and an 87?). S-F gives 6 meaningful tiers with semantic anchor points: S = exceptional, A = recommended, B = acceptable, C = caveats, D = avoid for new users, F = avoid entirely.
+          </p>
+        </details>
+        <details>
+          <summary>Are you affiliated with any of the bots?</summary>
+          <p>
+            No. We have no commercial relationship with any reviewed bot. We do not receive payment, traffic incentives, free subscriptions, sponsored content, or any other compensation. If that ever changes, we'll disclose it on the <a href="/about">About</a> page on the date it changes.
+          </p>
+        </details>
+        <details>
+          <summary>Will you have a paid tier?</summary>
+          <p>
+            Eventually, possibly — likely a Pro tier for deeper bot performance histories, real-time grade-change alerts, and bot-specific risk reports. The core grades will stay free. If we add affiliate links, they'll be in a separate clearly-labeled "/get-started" section, not embedded in review content.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter-section reveal">
+    <div class="newsletter-inner">
+      <div class="newsletter-eyebrow">Weekly research</div>
+      <h2>Get the <em>Bot of the Week</em> grade-change report.</h2>
+      <p>
+        Every Monday: which bots changed grade in the last 7 days, why, and what to do about it.
+        Free, no spam, unsubscribe anytime.
+      </p>
+      <form class="newsletter-form" action="https://buttondown.com/api/emails/embed-subscribe/autoedge" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/autoedge', 'popupwindow')">
+        <input type="email" name="email" placeholder="your@email.com" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-micro">No spam. No selling lists. AutoEdge Research, weekly.</p>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta reveal">
+    <div class="container">
+      <div class="section-eyebrow" style="text-align:center; color:var(--text-muted);">/ Start here</div>
+      <h2>Stop guessing. <em>Start grading.</em></h2>
+      <p class="section-sub">
+        47 bots reviewed. 8 graded F. Free, public, no signup. Browse by category.
+      </p>
+      <a href="/reviews/crypto/" class="btn btn-primary" style="font-size:16px; padding:16px 28px;">
+        Browse all 47 graded bots
+        <span class="btn-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-tag">
+          <div class="logo" style="margin-bottom: 12px;">
+            <span class="logo-dot"></span>
+            AutoEdge
+          </div>
+          <p style="font-size: 13px; line-height: 1.6;">
+            An independent review directory for algorithmic trading bots across stocks, crypto, and prediction markets. Independent, free, methodology-disclosed.
+          </p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px;">Reviews</div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <a href="/reviews/stocks/">Stock bots</a>
+              <a href="/reviews/crypto/">Crypto bots</a>
+              <a href="/reviews/prediction-markets/">Prediction market bots</a>
+              <a href="/vs-3commas">vs 3Commas</a>
+              <a href="/vs-cryptohopper">vs Cryptohopper</a>
+            </div>
+          </div>
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px;">Resources</div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <a href="/how-it-works">How it works</a>
+              <a href="/methodology/scoring">Scoring detail</a>
+              <a href="/methodology/limitations">Limitations</a>
+              <a href="/methodology/transparency">Transparency</a>
+              <a href="/blog/">Blog</a>
+              <a href="/about">About</a>
+              <a href="/roadmap">Roadmap</a>
+              <a href="/glossary">Glossary</a>
+              <a href="/press">Press</a>
+              <a href="#faq">FAQ</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="js/main.js"></script>
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <a href="/" class="bn-item" data-path="/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9v12h14V9"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="/reviews/crypto/" class="bn-item" data-path="/reviews">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 4l8 8 8-8M4 20l8-8 8 8"/></svg>
+      <span>Reviews</span>
+    </a>
+    <a href="/how-it-works" class="bn-item" data-path="/how-it-works">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM5 4v16M9 9h6M9 13h6M9 17h4"/></svg>
+      <span>How</span>
+    </a>
+    <a href="/blog/" class="bn-item" data-path="/blog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M8 13h8M8 17h5"/></svg>
+      <span>Blog</span>
+    </a>
+    <a href="/about" class="bn-item" data-path="/about">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c0-3.5 3-6 7-6s7 2.5 7 6"/></svg>
+      <span>About</span>
+    </a>
+  </nav>
+</body>
+</html>

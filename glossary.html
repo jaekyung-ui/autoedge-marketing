@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Trading bot glossary — algorithmic trading terms defined</title>
+  <meta name="description" content="Plain-language definitions of trading bot terms: grid bot, DCA, market-making, MEV, custody, slippage, and more. Glossary for AutoEdge bot reviews.">
+  <meta name="keywords" content="trading bot glossary, algorithmic trading terms, grid bot definition, DCA bot meaning, market making explained">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/glossary">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/glossary">
+  <meta property="og:title" content="Trading bot glossary — algorithmic trading terms defined">
+  <meta property="og:description" content="Plain-language definitions of trading bot terms used in AutoEdge reviews.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trading bot glossary — AutoEdge">
+  <meta name="twitter:description" content="Plain-language definitions of trading bot terms.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "name": "AutoEdge Trading Bot Glossary",
+    "description": "Definitions of algorithmic trading bot terminology used in AutoEdge reviews.",
+    "url": "https://autoedge-marketing.vercel.app/glossary"
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .gloss-section { margin: 48px 0; }
+    .gloss-section h2 {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .gloss-term {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .gloss-term:last-child { border-bottom: none; }
+    .gloss-term dt {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+    .gloss-term dd {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    .gloss-term dd code {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      background: var(--bg-card);
+      padding: 1px 6px;
+      border-radius: 4px;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta"><span class="cat">REFERENCE</span> · 22 terms · 2026-05-11</div>
+      <h1 class="article-title">Trading bot glossary</h1>
+      <p class="article-sub">Plain-language definitions of the terms AutoEdge uses in reviews and methodology pages.</p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <div class="gloss-section">
+      <h2>Strategy types</h2>
+      <dl>
+        <div class="gloss-term">
+          <dt>Grid bot</dt>
+          <dd>A bot that places buy and sell orders at regular price intervals (a "grid"). Profits when price oscillates within the grid range; loses when price trends out of the range. Common in crypto sideways markets. <em>Note: most grid bots fail in strong trends.</em></dd>
+        </div>
+        <div class="gloss-term">
+          <dt>DCA (Dollar-Cost Averaging) bot</dt>
+          <dd>A bot that buys a fixed dollar amount at regular intervals regardless of price. Reduces timing risk over long periods. Most "AI DCA" bots are just DCA with optional pause logic — the AI label is usually marketing.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Market-making bot</dt>
+          <dd>A bot that places both bid and ask orders on a market to capture the spread. Profits from spread × volume; needs deep capital and low fees to be viable. Examples: Hummingbot, Cryptohopper market-making mode.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Momentum / trend-following bot</dt>
+          <dd>A bot that enters positions in the direction of recent price movement. Works in trending markets; loses in chop. Most retail "trend bots" use simple moving-average crosses dressed up as proprietary logic.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Arbitrage bot</dt>
+          <dd>A bot that exploits price differences between two markets — same asset, different venues. Used to be lucrative; modern markets are mostly arbitraged-away by HFT. Cross-exchange crypto arb still exists but margins are thin.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Signal-following / copy-trading bot</dt>
+          <dd>A bot that mirrors trades from a trader or signal source. Quality is bottlenecked by the signal provider, not the bot. Usually only as good as the source — verify the source first.</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="gloss-section">
+      <h2>Risk and custody</h2>
+      <dl>
+        <div class="gloss-term">
+          <dt>Custodial bot</dt>
+          <dd>A bot that requires users to deposit funds into bot-controlled wallets. High counterparty risk — if the bot operator disappears, funds are gone. AutoEdge scores custodial bots significantly lower than API-key bots.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Non-custodial bot</dt>
+          <dd>A bot that trades via API keys on a user's exchange account. The bot never holds withdrawal permission; user funds stay on the exchange. Lower counterparty risk. Most reputable modern bots use this model.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Slippage</dt>
+          <dd>The difference between expected price and execution price. Bots that don't model slippage in backtests often look profitable in simulation but lose money live. AutoEdge methodology penalizes opaque slippage handling.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>MEV (Maximal Extractable Value)</dt>
+          <dd>On-chain only. The profit miners or validators can extract by reordering, including, or excluding transactions. DEX bots without MEV protection routinely get front-run. Look for Flashbots / MEV-Share integration in DEX bots.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Rug-pull</dt>
+          <dd>When a bot operator (or token team) abandons the product after collecting user funds or fees. AutoEdge's Disqualifying Flags include any team with rug-pull history — even if the new bot looks technically sound.</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="gloss-section">
+      <h2>Fees and incentives</h2>
+      <dl>
+        <div class="gloss-term">
+          <dt>Performance fee</dt>
+          <dd>A % of profits charged by the bot operator. Standard ranges: 0–20%. High-water-mark structures (only charged on new profit highs) are fairer than gross-profit structures.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Subscription fee</dt>
+          <dd>Flat monthly or annual fee. Free tiers usually have feature or volume caps. AutoEdge prefers transparent subscription pricing to performance-fee structures (less incentive for the bot to take excess risk).</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Affiliate commission</dt>
+          <dd>Payment to a referrer when a new user signs up. Industry standard in bot reviews: 30–50% of the referred user's lifetime subscription. This is why most "bot reviews" rank by payout. AutoEdge does not accept affiliate commissions.</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="gloss-section">
+      <h2>Markets and venues</h2>
+      <dl>
+        <div class="gloss-term">
+          <dt>CEX (Centralized Exchange)</dt>
+          <dd>Binance, Coinbase, Kraken, etc. Bots interact via API keys. Custody risk = exchange counterparty risk.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>DEX (Decentralized Exchange)</dt>
+          <dd>Uniswap, Curve, etc. Bots interact via wallet signatures. No custody risk to the bot, but transaction fees (gas) and MEV are factors.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Prediction market</dt>
+          <dd>A market where users trade YES/NO contracts on event outcomes. Polymarket (sports / crypto-native), Kalshi (regulated US), PredictIt (US politics). Bots for these markets are a newer category.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>PDT (Pattern Day Trader) rule</dt>
+          <dd>US-specific. Accounts under $25K can only do 3 day-trades per 5 business days. Stock bots without PDT-aware logic can lock out small accounts unexpectedly.</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="gloss-section">
+      <h2>Scoring and methodology</h2>
+      <dl>
+        <div class="gloss-term">
+          <dt>Disqualifying flag</dt>
+          <dd>A binary property that forces an automatic F grade regardless of dimension scores. AutoEdge tracks four: anonymous team, custody-required without audit, rug-pull history, guaranteed-returns marketing.</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Grade refresh cadence</dt>
+          <dd>How often each dimension gets re-evaluated. Trust: weekly. Fees: monthly. Transparency / audit: quarterly. Disqualifying flags: immediate (1–7 day lag).</dd>
+        </div>
+        <div class="gloss-term">
+          <dt>Methodology-based scoring</dt>
+          <dd>AutoEdge's approach: grade what's verifiable (strategy disclosure, audit status, custody model) rather than what's not (live P&L, future performance). Inverse of most review sites which grade on subjective "vibes" or backtest cherry-picks.</dd>
+        </div>
+      </dl>
+    </div>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

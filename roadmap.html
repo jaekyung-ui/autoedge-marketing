@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Roadmap — AutoEdge bot review directory</title>
+  <meta name="description" content="What AutoEdge is shipping next. Public roadmap by status: shipped, in progress, planned, exploring, blocked. Updated when reality changes the plan.">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/roadmap">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/roadmap">
+  <meta property="og:title" content="Roadmap — AutoEdge bot review directory">
+  <meta property="og:description" content="Public roadmap by status: shipped, in progress, planned, blocked.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roadmap — AutoEdge">
+  <meta name="twitter:description" content="Public roadmap by status: shipped, in progress, planned, blocked.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .quarter {
+      margin: 48px 0;
+    }
+    .quarter-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .roadmap-item {
+      display: flex;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .roadmap-item:last-child { border-bottom: none; }
+    .status-pill {
+      flex-shrink: 0;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 100px;
+      border: 1px solid;
+      height: fit-content;
+      white-space: nowrap;
+    }
+    .status-pill.shipped { color: var(--positive); border-color: var(--positive); }
+    .status-pill.progress { color: var(--accent); border-color: var(--accent); }
+    .status-pill.planned { color: var(--text-muted); border-color: var(--border-bright); }
+    .status-pill.exploring { color: var(--warning); border-color: var(--warning); }
+    .status-pill.blocked { color: var(--danger); border-color: var(--danger); }
+    .roadmap-item h3 {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+    .roadmap-item p {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta">
+        <span class="cat">ROADMAP</span> · Updated 2026-05-11
+      </div>
+      <h1 class="article-title">What's next on AutoEdge</h1>
+      <p class="article-sub">
+        What's shipped, what's in progress, what we're exploring, and what's blocked. Updated when reality changes the plan.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <div class="quarter">
+      <div class="quarter-label">Q2 2026 · Now</div>
+
+      <div class="roadmap-item">
+        <span class="status-pill shipped">Shipped</span>
+        <div>
+          <h3>47-bot baseline directory</h3>
+          <p>Stock (12), crypto (24), prediction markets (11). Five-dimension scores, letter grades, dated.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill shipped">Shipped</span>
+        <div>
+          <h3>Methodology disclosure</h3>
+          <p>Public scoring formula, disqualifying flags, category-specific signals, refresh cadence.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill progress">In progress</span>
+        <div>
+          <h3>Weekly grade-change reports</h3>
+          <p>Newsletter going out every Monday with grade movements, new flags, new bots indexed.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill progress">In progress</span>
+        <div>
+          <h3>Bot-detail pages</h3>
+          <p>Per-bot URLs (/bot/[slug]) with full dimension breakdown. Currently rolling out for top 20 graded bots.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quarter">
+      <div class="quarter-label">Q3 2026 · Planned</div>
+
+      <div class="roadmap-item">
+        <span class="status-pill planned">Planned</span>
+        <div>
+          <h3>Grade history graphs</h3>
+          <p>Visual timeline of how a bot's grade has moved since first indexed. Useful for spotting trajectory.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill planned">Planned</span>
+        <div>
+          <h3>Bot category sub-pages</h3>
+          <p>Within crypto: grid bots, DCA bots, arbitrage bots, market-makers. Within stocks: equities, options, futures.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill planned">Planned</span>
+        <div>
+          <h3>Side-by-side compare tool</h3>
+          <p>Pick 2–4 bots, see dimension scores in parallel. URL-shareable for recommending to others.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill planned">Planned</span>
+        <div>
+          <h3>RSS feed for grade changes</h3>
+          <p>Subscribe to grade movements specifically (not blog posts). Useful for bot operators monitoring their own grade.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quarter">
+      <div class="quarter-label">Q4 2026 · Exploring</div>
+
+      <div class="roadmap-item">
+        <span class="status-pill exploring">Exploring</span>
+        <div>
+          <h3>Korean / Japanese ecosystem expansion</h3>
+          <p>Currently underrepresented due to English-source bias. Considering a partnership with local researchers.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill exploring">Exploring</span>
+        <div>
+          <h3>Community-reported P&L verification</h3>
+          <p>Optional, opt-in reporting from real users with broker statements as proof. Hard problem — fraud risk high.</p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill exploring">Exploring</span>
+        <div>
+          <h3>API for grade data</h3>
+          <p>Free read-only API for grade scores, refresh dates, flags. For aggregators and educators.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quarter">
+      <div class="quarter-label">Blocked / postponed</div>
+
+      <div class="roadmap-item">
+        <span class="status-pill blocked">Blocked</span>
+        <div>
+          <h3>Live bot performance leaderboard</h3>
+          <p>
+            Blocked on verification problem. Most "live leaderboard" sites are vulnerable to bot operators fake-publishing curated performance windows. Without third-party broker integration, we can't verify. May revisit when regulated brokers expose audit APIs.
+          </p>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <span class="status-pill blocked">Blocked</span>
+        <div>
+          <h3>Affiliate revenue program</h3>
+          <p>
+            Intentionally postponed indefinitely. Affiliate revenue would compromise editorial independence — the entire reason the site exists. May revisit only if a structure emerges that doesn't influence grades (e.g., revenue from non-reviewed adjacent products).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <p style="color: var(--text-dim); font-size: 13px; margin-top: 60px;">
+      This roadmap is updated when our plans change. We don't pretend retroactively. If something we planned doesn't ship, it shows up here as "removed" with the reason.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

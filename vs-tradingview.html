@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TradingView alerts as a trading bot — what works and doesn't</title>
+  <meta name="description" content="Can TradingView replace a trading bot? AutoEdge analysis of the alert-to-broker webhook pattern, its limits, and when a real bot beats it.">
+  <meta name="keywords" content="tradingview as trading bot, tradingview alerts webhook, tradingview vs trading bot, can tradingview auto trade">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/vs-tradingview">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/vs-tradingview">
+  <meta property="og:title" content="TradingView as a trading bot — what works and doesn't">
+  <meta property="og:description" content="The alert-to-webhook pattern, its limits, and when a real bot beats it.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TradingView as a trading bot — AutoEdge">
+  <meta name="twitter:description" content="The alert-to-webhook pattern and its limits.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta">
+        <span class="cat">ANALYSIS</span> · 2026-05-11 · 7 min read
+      </div>
+      <h1 class="article-title">TradingView as a trading bot</h1>
+      <p class="article-sub">
+        It's not a bot, but many traders use it like one via the webhook-to-broker pattern. What works, what breaks, and when you should upgrade to a real bot.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <h2>TradingView isn't a trading bot — but you can fake one</h2>
+
+    <p>
+      TradingView is, at its core, a charting and alerting platform. It does not execute trades. It does not connect to a broker. It does not hold an API key. What it does have: <em>alerts that can fire webhooks</em>, which means with a small piece of glue infrastructure, you can turn a TradingView alert into an automated trade.
+    </p>
+
+    <p>
+      This is the "TradingView trading bot" pattern. It's not technically a bot in our taxonomy — but enough traders use it this way that we get asked about it constantly. So here's the honest analysis.
+    </p>
+
+    <h2>The webhook pattern</h2>
+
+    <p>
+      The typical setup:
+    </p>
+
+    <ol>
+      <li>Write a Pine Script strategy in TradingView. Backtest it. Iterate.</li>
+      <li>Set up an alert on the strategy. Configure the alert to fire a webhook URL.</li>
+      <li>Build (or buy) a small server endpoint that receives the webhook and places the trade via your broker's API.</li>
+      <li>Trades execute automatically when the strategy condition is met.</li>
+    </ol>
+
+    <p>
+      You can also use commercial relay services that handle the webhook-to-broker plumbing for you (Pickmytrade, Profitview, TradingConnector, AutoView for crypto). These are essentially TradingView execution layers.
+    </p>
+
+    <h2>What works about this pattern</h2>
+
+    <ul>
+      <li><strong>Strategy iteration speed.</strong> Pine Script's backtesting environment is excellent. Faster to iterate on strategy than any bot platform we've seen.</li>
+      <li><strong>You own your strategy.</strong> Your Pine Script lives in your TradingView account. No vendor lock-in.</li>
+      <li><strong>Visual debugging.</strong> Plot your entries / exits on the chart. See what the strategy is actually doing.</li>
+      <li><strong>Cheap.</strong> TradingView Pro is $14.95/mo; webhook relay services are $5–$30/mo. Total cost is 1/3 of a typical bot subscription.</li>
+    </ul>
+
+    <h2>What breaks</h2>
+
+    <h3>Latency and missed fills</h3>
+
+    <p>
+      TradingView alerts can lag the market by several seconds. The webhook then has to travel to your relay service, which then has to send to your broker. Cumulative latency: typically 2–10 seconds. For HFT or scalping strategies, this is fatal. For swing or position-trade strategies, it's tolerable.
+    </p>
+
+    <h3>Alert reliability</h3>
+
+    <p>
+      TradingView alerts can silently fail or be delayed during high-volatility periods (the exact moments you most need them to work). Pine Script strategy backtests show clean entries; live alerts during a flash-crash may not fire at all. This is a fundamental limit of the platform.
+    </p>
+
+    <h3>State management is hard</h3>
+
+    <p>
+      Strategies with persistent state (e.g., "scale in over 3 entries, exit when all 3 are profitable") are awkward to implement via webhooks. Your relay service has to maintain the state, not TradingView. This adds complexity and potential bugs.
+    </p>
+
+    <h3>No paper-trading-to-live parity</h3>
+
+    <p>
+      TradingView's backtesting engine uses idealized fills, no slippage, no realistic gap handling. A strategy that backtests +30%/year often loses money live because of slippage that the backtest didn't model.
+    </p>
+
+    <h2>When the webhook pattern is good enough</h2>
+
+    <ul>
+      <li>Swing trading on liquid assets (BTC, ETH, SPY, large-cap stocks). 5-second latency doesn't kill you.</li>
+      <li>You've written your strategy in Pine Script and want to deploy it without learning a new bot platform.</li>
+      <li>You trade fewer than 5 entries per week. Alert reliability matters less.</li>
+      <li>You're willing to monitor execution manually and intervene if a relay fails.</li>
+    </ul>
+
+    <h2>When you should use a real bot</h2>
+
+    <ul>
+      <li><strong>Market-making or grid strategies.</strong> These need persistent state and low latency. Use Hummingbot (Grade S, free, open-source) or Bitsgap (Grade A).</li>
+      <li><strong>Strategies requiring &lt; 1 second execution.</strong> Use a bot that lives at the exchange-API level, not at the alert-relay level.</li>
+      <li><strong>You want execution that survives your laptop being asleep.</strong> A bot platform runs in the cloud. Your TradingView account can be open in a browser tab that crashed two hours ago.</li>
+      <li><strong>Multi-leg or hedged strategies.</strong> The atomic-execution guarantees you need exist in real bot platforms, not in webhook chains.</li>
+    </ul>
+
+    <h2>The grade question</h2>
+
+    <p>
+      We don't grade TradingView as a bot because it isn't one. We grade the webhook-relay services that turn it into one — they show up in our crypto and stock review databases. None of them score above Grade B because the architecture itself (TradingView → webhook → relay → broker) has structural latency and reliability problems no relay can fix.
+    </p>
+
+    <p>
+      If you're using TradingView alerts to fire trades, you're getting a tool that's good enough for 60–70% of retail strategies. For the remaining 30–40%, the tool is the bottleneck on your performance.
+    </p>
+
+    <h2>Honest recommendations</h2>
+
+    <ul>
+      <li><strong>Starting out, want to learn:</strong> Use TradingView + webhook relay. Cheap, fast iteration, fine for swing trades.</li>
+      <li><strong>Have a working strategy you want to scale:</strong> Port to a real bot platform. QuantConnect for stocks (Grade S), Hummingbot or Freqtrade for crypto (Grade S each).</li>
+      <li><strong>Want it set-and-forget:</strong> Real bot. TradingView's reliability isn't enough.</li>
+      <li><strong>Want highest possible execution speed:</strong> Real bot, ideally one that colocates with your exchange's matching engine.</li>
+    </ul>
+
+    <p>
+      Full crypto bot category: <a href="/reviews/crypto/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">/reviews/crypto/</a>.
+      Stock bots: <a href="/reviews/stocks/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">/reviews/stocks/</a>.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

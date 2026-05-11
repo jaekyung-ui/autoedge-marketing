@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Scoring methodology — how AutoEdge calculates bot grades</title>
+  <meta name="description" content="The exact formula behind every AutoEdge bot grade. Five dimensions, weights, sub-component breakdowns, edge cases. Falsifiable methodology with worked examples.">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/methodology/scoring">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/methodology/scoring">
+  <meta property="og:title" content="Scoring methodology — AutoEdge bot grades">
+  <meta property="og:description" content="The exact formula behind every AutoEdge bot grade.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scoring methodology — AutoEdge">
+  <meta name="twitter:description" content="The exact formula behind every bot grade.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Scoring methodology — AutoEdge bot grades",
+    "author": { "@type": "Organization", "name": "AutoEdge" },
+    "datePublished": "2026-05-11",
+    "image": "https://autoedge-marketing.vercel.app/assets/og-default.png"
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta"><span class="cat">METHODOLOGY</span> · /methodology/scoring · 2026-05-11</div>
+      <h1 class="article-title">Scoring methodology</h1>
+      <p class="article-sub">
+        The full formula. Every dimension. Every weight. Every edge case. Falsifiable from public information.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <h2 id="composite">The composite formula</h2>
+
+    <pre><code>Composite = (Transparency + Fees + Audit + Custody + Trust) ÷ 5
+
+If any dimension &lt; 20 → Composite = min(Composite, 50)
+If any disqualifying flag is true → Composite = 0 (Grade F)</code></pre>
+
+    <p>
+      Each of the five dimensions is scored 0–100 using sub-components specific to that dimension. The composite is a simple unweighted average — we considered weighted averages but found that weighting introduces opaque value judgments without improving signal.
+    </p>
+
+    <h2 id="cap">The dimension-floor cap</h2>
+
+    <p>
+      Why does any single dimension below 20 cap the total at 50? Because we don't want a bot to compensate for hidden strategy (Transparency = 10) with cheap fees (Fees = 90) and end up with an A grade. Hidden strategy is a structural problem; cheap fees don't fix it.
+    </p>
+
+    <p>
+      Example: a closed-source AI bot with no audit, no doxxed team, but a free tier and a clean rug-pull record:
+    </p>
+
+    <ul>
+      <li>Transparency: 15 (no strategy disclosure)</li>
+      <li>Fees: 95 (free, transparent pricing)</li>
+      <li>Audit: 20 (no audit, no open-source)</li>
+      <li>Custody: 100 (API-key based)</li>
+      <li>Trust: 60 (clean history, partially doxxed)</li>
+      <li>Raw average: 58</li>
+      <li>Cap triggered (Transparency &lt; 20): final = 50 → Grade C</li>
+    </ul>
+
+    <h2 id="dim1">Dimension 1: Transparency (0–100)</h2>
+
+    <p>
+      Three sub-components, averaged:
+    </p>
+
+    <ul>
+      <li><strong>Strategy class disclosure</strong> (40% of dimension) — Does the bot disclose its core strategy class (grid, DCA, market-making, momentum, arbitrage, signal-following, copy-trading)? "AI-powered" or "proprietary" without further detail scores 0 on this sub.</li>
+      <li><strong>Configuration transparency</strong> (30%) — Are configurable parameters documented? Are defaults explained?</li>
+      <li><strong>Source availability</strong> (30%) — Open-source = 100. Closed-source with detailed docs = 60. Closed-source with marketing-only docs = 20.</li>
+    </ul>
+
+    <h2 id="dim2">Dimension 2: Fees (0–100)</h2>
+
+    <p>
+      Three sub-components, averaged:
+    </p>
+
+    <ul>
+      <li><strong>Subscription cost</strong> (40%) — Free tier available? Pricing public? Reasonable for feature set?</li>
+      <li><strong>Performance fee structure</strong> (40%) — 0% performance fee = 100. High-water-mark, low % (10% or less) = 75. Gross profit, &gt;20% = 30 or below.</li>
+      <li><strong>Hidden costs</strong> (20%) — Spread markups, gas-fee surcharges, fiat-conversion fees, withdrawal limits. Each undisclosed cost subtracts 20 points.</li>
+    </ul>
+
+    <h2 id="dim3">Dimension 3: Audit (0–100)</h2>
+
+    <p>
+      Single scale, not averaged. Bot's audit posture maps to a fixed score:
+    </p>
+
+    <ul>
+      <li><strong>100</strong> — Open-source on a public repo, with CI tests, and reproducible builds.</li>
+      <li><strong>90</strong> — Open-source, with CI tests.</li>
+      <li><strong>80</strong> — Closed source, but third-party security audit published (Trail of Bits, OpenZeppelin, Halborn, ChainSecurity, etc.) within the last 18 months.</li>
+      <li><strong>60</strong> — Closed source, third-party audit older than 18 months OR active paid bug bounty program (Immunefi, HackerOne).</li>
+      <li><strong>40</strong> — Closed source, no audit, but team is doxxed with verifiable engineering background (LinkedIn, conference talks, prior public projects).</li>
+      <li><strong>20</strong> — Closed source, no audit, partially doxxed (one founder visible, rest unknown).</li>
+      <li><strong>0</strong> — Closed source, no audit, fully anonymous team — especially if the bot requires custody. Triggers the disqualifying flag.</li>
+    </ul>
+
+    <h2 id="dim4">Dimension 4: Custody (0–100)</h2>
+
+    <p>
+      Single scale based on funds-handling model:
+    </p>
+
+    <ul>
+      <li><strong>100</strong> — Fully non-custodial. Bot trades via API keys with no withdrawal permission. Funds never leave the user's exchange/wallet.</li>
+      <li><strong>80</strong> — Non-custodial, but with optional managed mode that some users opt into. Default mode is non-custodial.</li>
+      <li><strong>60</strong> — Custodial, but funds segregated and insured (e.g., regulated broker integration like Composer, regulated CFTC-registered Kalshi tools).</li>
+      <li><strong>30</strong> — Custodial, unregulated, but funds held at named major exchange counterparty (not bot-controlled wallet).</li>
+      <li><strong>0</strong> — Custodial, unregulated, funds held in bot-controlled wallets with no third-party verification. Triggers disqualifying flag if combined with no audit.</li>
+    </ul>
+
+    <h2 id="dim5">Dimension 5: Trust (0–100)</h2>
+
+    <p>
+      Four sub-components, weighted:
+    </p>
+
+    <ul>
+      <li><strong>Time in market</strong> (40%) — Bot existed for at least 18 months without major incidents. Years × 20, capped at 100. 6-month-old bot scores 10, 18-month bot scores 30, 5-year bot scores 100.</li>
+      <li><strong>Community sentiment</strong> (30%) — Net Trustpilot rating + Reddit / forum sentiment + BBB complaints (if applicable). Aggregated from public sources, refreshed weekly.</li>
+      <li><strong>Team public presence</strong> (20%) — Doxxed founders score 80–100, single named individual scores 40–60, fully anonymous scores 0.</li>
+      <li><strong>Regulatory standing</strong> (10%) — Registered entity in a major jurisdiction, no enforcement actions, scores 100. Active SEC / CFTC / FCA complaints score 0.</li>
+    </ul>
+
+    <h2 id="grade-map">From score to grade</h2>
+
+    <pre><code>S = 90 – 100
+A = 75 – 89
+B = 60 – 74
+C = 45 – 59
+D = 30 – 44
+F = 0 – 29, or any disqualifying flag</code></pre>
+
+    <p>
+      The grade buckets aren't equal-width — they're calibrated to user-relevant outcomes:
+    </p>
+
+    <ul>
+      <li><strong>S (top 10%)</strong> — bots with no meaningful gaps. Safe to recommend without long caveats.</li>
+      <li><strong>A (next 15%)</strong> — recommended with one or two minor caveats documented.</li>
+      <li><strong>B (next 15%)</strong> — acceptable for specific use cases, not blanket recommendations.</li>
+      <li><strong>C (next 15%)</strong> — caveats outweigh benefits for most users. Experienced users only.</li>
+      <li><strong>D (next 15%)</strong> — significant red flags. Active avoidance for new users.</li>
+      <li><strong>F (bottom 30%)</strong> — disqualifying flags or sub-30 composite. Avoid entirely.</li>
+    </ul>
+
+    <h2 id="example">Worked example — Hummingbot</h2>
+
+    <p>
+      To make this concrete, here's how Hummingbot scores (Grade S, 91/100):
+    </p>
+
+    <ul>
+      <li><strong>Transparency: 95</strong> — Market-making strategy class explicit in docs. Configuration parameters fully documented. Code on public GitHub.</li>
+      <li><strong>Fees: 100</strong> — Free, open-source. No subscription. No performance fee.</li>
+      <li><strong>Audit: 90</strong> — Open-source with CI test suite. Not formally audited, but code is reviewed by community.</li>
+      <li><strong>Custody: 100</strong> — Fully non-custodial. Bot trades via API keys; users hold their own funds on the exchange.</li>
+      <li><strong>Trust: 70</strong> — Founded 2019 (Coinbase Ventures-backed), partially doxxed (CoinAlpha team), no known incidents, established community.</li>
+      <li><strong>Composite: (95+100+90+100+70)/5 = 91</strong> → Grade S</li>
+    </ul>
+
+    <h2 id="dispute">If you think we got it wrong</h2>
+
+    <p>
+      Disagree with a score? See the <a href="/methodology/transparency">transparency page</a> for our correction process. We document the source for every sub-component, so corrections can target a specific claim. We do not adjust grades based on "you should rank us higher" requests without a source-backed claim to update.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

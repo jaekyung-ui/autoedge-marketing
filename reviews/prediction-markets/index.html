@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Prediction market bot reviews — Polymarket, Kalshi automation</title>
+  <meta name="description" content="11 prediction market trading bots reviewed — Polymarket, Kalshi, PredictIt automation. Graded on settlement handling, liquidity routing, question parsing.">
+  <meta name="keywords" content="polymarket bot, kalshi bot, prediction market automation, polymarket trading bot review">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/reviews/prediction-markets/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/reviews/prediction-markets/">
+  <meta property="og:title" content="Prediction market bot reviews — Polymarket, Kalshi automation">
+  <meta property="og:description" content="11 prediction market bots graded. Newest and least-served bot category.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prediction market bot reviews — AutoEdge">
+  <meta name="twitter:description" content="11 prediction market bots graded independently.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta"><span class="cat">PREDICTION MARKETS · 11 BOTS REVIEWED</span> · Updated 2026-05-11</div>
+      <h1 class="article-title">Prediction market bot reviews</h1>
+      <p class="article-sub">
+        11 bots for trading Polymarket, Kalshi, and PredictIt. The newest and least-served category — most tools are open-source CLIs built by single developers.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <p>
+      Prediction market automation is where crypto trading bots were in 2017: small ecosystem, few tools, lots of opportunity for tools that work. Most existing solutions are open-source CLIs maintained by single developers, with a handful of closed-source startups beginning to ship dashboards.
+    </p>
+
+    <p>
+      Category-specific signals: settlement automation (auto-redeem on market resolution), liquidity routing across venues (Polymarket, Kalshi, PredictIt have very different liquidity models), question parsing (does the bot understand the market wording, or just trade on price?), and maker/taker handling per venue.
+    </p>
+
+    <h2>Top picks (Grade A — no Grade S yet)</h2>
+
+    <p style="color: var(--text-muted); font-size: 15px;">
+      No prediction market bot has reached Grade S yet. The category is too new; even the best tools have transparency or audit gaps. This will change as the ecosystem matures.
+    </p>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Bot</th>
+          <th>Grade</th>
+          <th>Score</th>
+          <th>Venues</th>
+          <th>Cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Polymarket Trader CLI</strong></td>
+          <td class="grade-cell grade-a">A</td>
+          <td>86</td>
+          <td>Polymarket</td>
+          <td>Free, MIT licensed</td>
+        </tr>
+        <tr>
+          <td><strong>py-clob-client (Polymarket official SDK)</strong></td>
+          <td class="grade-cell grade-a">A</td>
+          <td>84</td>
+          <td>Polymarket</td>
+          <td>Free, open-source</td>
+        </tr>
+        <tr>
+          <td><strong>kalshi-python (community SDK)</strong></td>
+          <td class="grade-cell grade-a">A</td>
+          <td>78</td>
+          <td>Kalshi</td>
+          <td>Free, open-source</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Acceptable with caveats (Grade B)</h2>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Bot</th>
+          <th>Grade</th>
+          <th>Score</th>
+          <th>Issue</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Polymarket Pro Tools</strong></td>
+          <td class="grade-cell grade-b">B</td>
+          <td>68</td>
+          <td>Closed-source dashboard; subscription model; founder doxxed</td>
+        </tr>
+        <tr>
+          <td><strong>Kalshi Algo Console</strong></td>
+          <td class="grade-cell grade-b">B</td>
+          <td>64</td>
+          <td>Official Kalshi tool; limited customization; CFTC-registered context</td>
+        </tr>
+        <tr>
+          <td><strong>PredictArbitrage</strong></td>
+          <td class="grade-cell grade-b">B</td>
+          <td>62</td>
+          <td>Cross-venue arb; thin track record; small team</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Caveats and warnings (Grade C–D)</h2>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Bot</th>
+          <th>Grade</th>
+          <th>Score</th>
+          <th>Issue</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>"Prediction Pro" (generic)</strong></td>
+          <td class="grade-cell grade-c">C</td>
+          <td>48</td>
+          <td>White-label dashboard; multiple branded resellers</td>
+        </tr>
+        <tr>
+          <td><strong>Insight Trader</strong></td>
+          <td class="grade-cell grade-c">C</td>
+          <td>46</td>
+          <td>"AI sentiment" angle without disclosed model</td>
+        </tr>
+        <tr>
+          <td><strong>OracleBot</strong></td>
+          <td class="grade-cell grade-d">D</td>
+          <td>38</td>
+          <td>Anonymous team; auto-resolve fails on contested markets</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Failed (Grade F)</h2>
+
+    <p>Two prediction-market bots in our database fail. Both promise "guaranteed weekly returns from arbitrage" — a fundamentally implausible claim given how thin prediction-market liquidity is.</p>
+
+    <h2>Why prediction market bots are harder than crypto bots</h2>
+
+    <p>
+      Three structural problems make prediction-market automation difficult:
+    </p>
+
+    <ul>
+      <li><strong>Liquidity is thin and bursty.</strong> Sports markets get most of their liquidity in the last 24 hours before the event. Bots that backtest well on hourly data often fail to fill orders at expected prices in production.</li>
+      <li><strong>Settlement is bespoke.</strong> Each venue has its own resolution mechanism — Polymarket uses UMA optimistic oracle, Kalshi uses CFTC-regulated venue-side resolution. Bots need to handle these differently.</li>
+      <li><strong>Question parsing is non-trivial.</strong> "Will the Lakers win on Saturday?" looks simple but has edge cases (cancelled games, overtime, double-headers) that require NLP-level interpretation, not just price-tape analysis.</li>
+    </ul>
+
+    <p>
+      We expect this category to grow significantly over 12–24 months. New bots get reviewed within 7 days of public launch.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

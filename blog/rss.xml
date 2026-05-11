@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AutoEdge Research</title>
+    <link>https://autoedge-marketing.vercel.app/blog/</link>
+    <description>Independent research on algorithmic trading bots. Methodology deep-dives, industry analysis, and head-to-head comparisons.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 11 May 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://autoedge-marketing.vercel.app/blog/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Why most trading bot reviews are paid placements</title>
+      <link>https://autoedge-marketing.vercel.app/blog/why-most-bot-reviews-are-paid.html</link>
+      <guid isPermaLink="true">https://autoedge-marketing.vercel.app/blog/why-most-bot-reviews-are-paid.html</guid>
+      <pubDate>Mon, 11 May 2026 12:00:00 GMT</pubDate>
+      <description>Affiliate commissions of 30-50% of subscription fees create a structural incentive to score every bot highly. The math, the patterns, and what an alternative looks like.</description>
+      <category>Meta</category>
+    </item>
+
+    <item>
+      <title>Best crypto trading bots in 2026 — what "best" actually means</title>
+      <link>https://autoedge-marketing.vercel.app/blog/best-crypto-trading-bots-2026.html</link>
+      <guid isPermaLink="true">https://autoedge-marketing.vercel.app/blog/best-crypto-trading-bots-2026.html</guid>
+      <pubDate>Sun, 10 May 2026 12:00:00 GMT</pubDate>
+      <description>The top crypto bots by AutoEdge methodology. Why our ranking differs from the affiliate-funded review sites. What "best for you" depends on.</description>
+      <category>Analysis</category>
+    </item>
+
+    <item>
+      <title>3Commas vs Cryptohopper: an independent head-to-head</title>
+      <link>https://autoedge-marketing.vercel.app/blog/3commas-vs-cryptohopper-honest-comparison.html</link>
+      <guid isPermaLink="true">https://autoedge-marketing.vercel.app/blog/3commas-vs-cryptohopper-honest-comparison.html</guid>
+      <pubDate>Fri, 08 May 2026 12:00:00 GMT</pubDate>
+      <description>Both Grade B in our database. Dimension-by-dimension comparison of the two most-marketed crypto bots. Where each wins, where each loses.</description>
+      <category>Comparison</category>
+    </item>
+
+    <item>
+      <title>How to evaluate a trading bot — the 15-minute checklist</title>
+      <link>https://autoedge-marketing.vercel.app/blog/how-to-evaluate-a-trading-bot.html</link>
+      <guid isPermaLink="true">https://autoedge-marketing.vercel.app/blog/how-to-evaluate-a-trading-bot.html</guid>
+      <pubDate>Wed, 06 May 2026 12:00:00 GMT</pubDate>
+      <description>The five questions that filter out 80% of bad bots in 15 minutes. The reusable framework behind AutoEdge's methodology, condensed for personal use.</description>
+      <category>Education</category>
+    </item>
+
+    <item>
+      <title>Prediction market bots: the emerging category</title>
+      <link>https://autoedge-marketing.vercel.app/blog/prediction-market-bots-emerging-category.html</link>
+      <guid isPermaLink="true">https://autoedge-marketing.vercel.app/blog/prediction-market-bots-emerging-category.html</guid>
+      <pubDate>Mon, 04 May 2026 12:00:00 GMT</pubDate>
+      <description>Polymarket and Kalshi automation is where crypto trading bots were in 2017. What's shipping, what's vaporware, and where the category goes next.</description>
+      <category>Category</category>
+    </item>
+
+    <item>
+      <title>Why grid bots fail in trending markets</title>
+      <link>https://autoedge-marketing.vercel.app/blog/why-grid-bots-fail-in-trending-markets.html</link>
+      <guid isPermaLink="true">https://autoedge-marketing.vercel.app/blog/why-grid-bots-fail-in-trending-markets.html</guid>
+      <pubDate>Sat, 02 May 2026 12:00:00 GMT</pubDate>
+      <description>The #1 reason retail bot users lose money: strategy-market mismatch. A walkthrough of why grid bots structurally underperform when prices trend.</description>
+      <category>Strategy</category>
+    </item>
+
+  </channel>
+</rss>

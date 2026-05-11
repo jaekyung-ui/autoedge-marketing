@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>How AutoEdge grades trading bots — methodology disclosed</title>
+  <meta name="description" content="The full five-dimension scoring methodology behind AutoEdge bot grades. Transparency, fees, audit, custody, trust — each scored 0-100, averaged, capped by disqualifying flags.">
+  <meta name="keywords" content="trading bot methodology, bot review scoring, algorithmic trading bot evaluation, how to evaluate trading bot">
+  <meta name="author" content="AutoEdge">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/how-it-works">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/how-it-works">
+  <meta property="og:title" content="How AutoEdge grades trading bots — methodology disclosed">
+  <meta property="og:description" content="Five-dimension scoring across transparency, fees, audit, custody, and trust. Methodology fully public.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How AutoEdge grades trading bots — methodology disclosed">
+  <meta name="twitter:description" content="Five-dimension scoring across transparency, fees, audit, custody, and trust.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "How AutoEdge grades trading bots — methodology disclosed",
+    "description": "The full five-dimension scoring methodology behind AutoEdge bot grades.",
+    "author": { "@type": "Organization", "name": "AutoEdge" },
+    "datePublished": "2026-05-11",
+    "image": "https://autoedge-marketing.vercel.app/assets/og-default.png"
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta">
+        <span class="cat">METHODOLOGY</span> · Updated 2026-05-11
+      </div>
+      <h1 class="article-title">How AutoEdge grades trading bots</h1>
+      <p class="article-sub">
+        Five dimensions, 0–100 each. Capped by disqualifying flags. No live performance verification — methodology only.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <p>
+      The trading bot review industry has a structural problem: most reviewers earn a commission every time a reader signs up for a bot they reviewed. A typical affiliate payout is 30–50% of the bot's monthly subscription, recurring. This creates an obvious incentive to score every bot highly — and to bury (or never publish) the ones that don't pay out.
+    </p>
+
+    <p>
+      AutoEdge doesn't accept affiliate payments. We grade against a published methodology and let the scores fall where they fall. Eight of the 47 bots in our current database are graded F. None of them will ever pay us a referral fee — that's the point.
+    </p>
+
+    <h2 id="formula">The five-dimension score</h2>
+
+    <p>
+      Every bot gets evaluated on five dimensions, each scored 0–100. The composite is a simple average:
+    </p>
+
+    <pre><code>Score = (Transparency + Fees + Audit + Custody + Trust) ÷ 5</code></pre>
+
+    <p>
+      The composite maps to a letter grade:
+    </p>
+
+    <ul>
+      <li><strong>S (90–100)</strong> — exceptional; no significant gaps in any dimension</li>
+      <li><strong>A (75–89)</strong> — recommended; minor caveats only</li>
+      <li><strong>B (60–74)</strong> — acceptable; specific use cases only</li>
+      <li><strong>C (45–59)</strong> — caveats; suitable for experienced users with caveats documented</li>
+      <li><strong>D (30–44)</strong> — avoid for new users; significant red flags</li>
+      <li><strong>F (below 30, or any disqualifying flag)</strong> — avoid entirely</li>
+    </ul>
+
+    <p>
+      Any single dimension scoring below 20 caps the total at 50 (grade C maximum), regardless of how strong the other four are. A bot that hides its strategy can't get an A grade by paying low fees.
+    </p>
+
+    <h3>Dimension 1: Transparency (0–100)</h3>
+
+    <p>
+      Does the bot disclose its core strategy class in plain language? "AI-powered" doesn't count. We require one of: market-making, grid trading, DCA (dollar-cost averaging), momentum / trend-following, mean reversion, arbitrage, signal-following, or copy-trading. The strategy can have layered configuration, but the base mechanism must be classifiable.
+    </p>
+
+    <p>
+      Bots that describe themselves as "proprietary AI" or "machine learning that adapts to the market" without disclosing the underlying class score below 30 on this dimension. Bots with open-source code score 90+ automatically.
+    </p>
+
+    <h3>Dimension 2: Fees (0–100)</h3>
+
+    <p>
+      Three sub-components, scored separately and averaged:
+    </p>
+
+    <ul>
+      <li><strong>Subscription cost</strong> — free tier available? Pricing public on landing page (not hidden behind a sales call)?</li>
+      <li><strong>Performance fee structure</strong> — fixed % or sliding scale? Whose definition of "profit"?</li>
+      <li><strong>Hidden costs</strong> — spread markups, gas-fee surcharges, fiat-conversion fees, withdrawal limits</li>
+    </ul>
+
+    <p>
+      A free open-source bot scores 100. A $50/month bot with transparent flat pricing scores 85. A bot with "contact us for pricing" or a 20%+ performance fee scores below 40.
+    </p>
+
+    <h3>Dimension 3: Audit (0–100)</h3>
+
+    <p>
+      Can someone verify the bot does what it claims? This dimension has the widest distribution:
+    </p>
+
+    <ul>
+      <li><strong>100</strong> — open-source code on a public repo, with continuous-integration test suite</li>
+      <li><strong>80</strong> — closed source, but third-party security audit published (Trail of Bits, OpenZeppelin, Halborn, etc.)</li>
+      <li><strong>60</strong> — closed source, but bug bounty program with paid rewards</li>
+      <li><strong>40</strong> — closed source, no audit, but team is doxxed and has public engineering background</li>
+      <li><strong>20</strong> — closed source, no audit, anonymous team</li>
+      <li><strong>0</strong> — closed source, no audit, anonymous team, and the bot requires custody of funds</li>
+    </ul>
+
+    <h3>Dimension 4: Custody (0–100)</h3>
+
+    <p>
+      Does the bot hold user funds, or does it trade via API keys on the user's exchange account?
+    </p>
+
+    <ul>
+      <li><strong>100</strong> — fully non-custodial; bot never has withdrawal permission on user funds (read-only or trade-only API keys)</li>
+      <li><strong>60</strong> — custodial, but funds segregated and insured (e.g., regulated broker integration)</li>
+      <li><strong>30</strong> — custodial, unregulated, but funds held with major exchange counterparty</li>
+      <li><strong>0</strong> — custodial, unregulated, funds held in bot-controlled wallets with no third-party verification</li>
+    </ul>
+
+    <p>
+      Custodial bots that hold user funds carry counterparty risk equivalent to an unregulated exchange — historically, this is where most trading-bot failures convert into user losses. The dimension is heavily weighted against custody.
+    </p>
+
+    <h3>Dimension 5: Trust (0–100)</h3>
+
+    <p>
+      Community signal aggregated from four sources:
+    </p>
+
+    <ul>
+      <li><strong>Time in market</strong> — bot existed for at least 18 months without major incidents (40% of score)</li>
+      <li><strong>Trustpilot / Reddit / forum reputation</strong> — net sentiment from public reviews (30%)</li>
+      <li><strong>Team public presence</strong> — doxxed founders, conference talks, GitHub activity (20%)</li>
+      <li><strong>Regulatory standing</strong> — registered entity in a major jurisdiction, no enforcement actions (10%)</li>
+    </ul>
+
+    <p>
+      Trust is the most subjective dimension and the one we revisit most often. A single high-profile exploit or rug-pull immediately drops a bot's trust score by 50 points.
+    </p>
+
+    <h2 id="flags">Disqualifying flags</h2>
+
+    <p>
+      Some characteristics override the score and force an automatic F grade, regardless of how the bot performs on the five dimensions:
+    </p>
+
+    <ul>
+      <li><strong>🚩 Anonymous team</strong> — no doxxed founders or registered company entity. Anonymous teams cannot be held accountable; the asymmetry is fatal.</li>
+      <li><strong>🚩 Custody required + no audit</strong> — bot holds user funds AND has not been independently audited. This is the rug-pull setup.</li>
+      <li><strong>🚩 Rug-pull history</strong> — team has previously abandoned a bot with user funds or assets. We don't forget.</li>
+      <li><strong>🚩 Guaranteed returns marketing</strong> — landing page claims fixed % returns ("earn 5% per week"). This is securities fraud in most jurisdictions.</li>
+    </ul>
+
+    <h2 id="categories">Category-specific signals</h2>
+
+    <p>
+      Beyond the five core dimensions, each market category has unique evaluation criteria we apply as tiebreakers:
+    </p>
+
+    <h3>📈 Stock trading bots</h3>
+
+    <p>
+      Stock bots must integrate with a real broker (IBKR, Alpaca, TD Ameritrade, Schwab API) — bots that simulate orders without real execution are downgraded. Additional evaluation:
+    </p>
+
+    <ul>
+      <li>Pattern Day Trader (PDT) rule handling for accounts under $25K</li>
+      <li>After-hours / extended-hours session support</li>
+      <li>Options chain access and execution</li>
+      <li>Tax-loss-harvesting awareness (US: wash sale rule, Korea: capital gains threshold)</li>
+    </ul>
+
+    <h3>⚡ Crypto trading bots</h3>
+
+    <p>
+      Crypto bots are evaluated on exchange-list breadth and on-chain economics:
+    </p>
+
+    <ul>
+      <li>CEX coverage (Binance, Coinbase, Kraken, Bybit, OKX — top 5 minimum)</li>
+      <li>DEX coverage for on-chain bots (Uniswap, Curve, Jupiter)</li>
+      <li>MEV protection on DEX trades (Flashbots, MEV-Share, private mempool)</li>
+      <li>Gas-fee economics — does the strategy still profit after gas?</li>
+      <li>Stablecoin support and pegging risk disclosure</li>
+    </ul>
+
+    <h3>🎯 Prediction market bots</h3>
+
+    <p>
+      The newest and most thinly served category. Evaluation criteria:
+    </p>
+
+    <ul>
+      <li>Settlement automation (auto-redeem on market resolution)</li>
+      <li>Liquidity routing across multiple venues (Polymarket, Kalshi, PredictIt)</li>
+      <li>Question parsing — does the bot understand market wording or just trade on price?</li>
+      <li>Maker/taker handling on each venue's specific liquidity model</li>
+    </ul>
+
+    <h2 id="refresh">Refresh cadence</h2>
+
+    <p>
+      Every grade is dated. We refresh:
+    </p>
+
+    <ul>
+      <li><strong>Weekly</strong> — Trust dimension (community sentiment changes fast)</li>
+      <li><strong>Monthly</strong> — Fees dimension (subscription changes, new sub-tiers)</li>
+      <li><strong>Quarterly</strong> — Transparency and Audit (new docs, audits published)</li>
+      <li><strong>Immediately</strong> — Disqualifying flags trigger (exploit, rug, regulatory action). May lag 1–7 days for first detection.</li>
+    </ul>
+
+    <h2 id="limitations">What we don't do</h2>
+
+    <p>
+      Transparency about what this methodology <em>doesn't</em> measure:
+    </p>
+
+    <ul>
+      <li><strong>Live performance verification.</strong> We don't run bots with our own capital. Profitability depends on market regime, entry timing, and capital size — variables that are not properties of the bot itself.</li>
+      <li><strong>Backtesting accuracy.</strong> Most bots publish backtest results. We don't verify them; we evaluate whether they're <em>presented honestly</em> (out-of-sample data? transaction costs included? slippage modeled?).</li>
+      <li><strong>Strategy theoretical edge.</strong> A grid bot in a trending market loses money; a momentum bot in a chop market loses money. We don't predict which regime you'll trade in.</li>
+      <li><strong>Korean / Japanese / Chinese bot ecosystems.</strong> Our source bias is English-language docs, forums, and review sites. Significant local ecosystems are underrepresented.</li>
+    </ul>
+
+    <p>
+      Read the full <a href="/methodology/limitations">limitations page</a> for the canonical disclosure list.
+    </p>
+
+    <h2 id="get-grade">How to read a grade</h2>
+
+    <p>
+      A grade is a filter, not a recommendation. A grade-A bot can lose your money. A grade-D bot can make money for someone with the right setup. Use grades to <em>narrow the field</em> — eliminate bots with disqualifying flags, eliminate bots with weak transparency or custody scores — and then do your own evaluation on the survivors.
+    </p>
+
+    <p>
+      Start with the review pages by category:
+      <a href="/reviews/stocks/">stock bots</a>,
+      <a href="/reviews/crypto/">crypto bots</a>,
+      <a href="/reviews/prediction-markets/">prediction market bots</a>.
+    </p>
+
+    <p>
+      Questions about a specific bot's grade? The dimension breakdown is on each bot's review page. Disagree with a score? See the <a href="/methodology/transparency">transparency page</a> for our correction process.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-tag">
+          <div class="logo" style="margin-bottom: 12px;">
+            <span class="logo-dot"></span>
+            AutoEdge
+          </div>
+          <p style="font-size: 13px; line-height: 1.6;">
+            An independent review directory for algorithmic trading bots. Independent, free, methodology-disclosed.
+          </p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px;">Reviews</div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <a href="/reviews/stocks/">Stock bots</a>
+              <a href="/reviews/crypto/">Crypto bots</a>
+              <a href="/reviews/prediction-markets/">Prediction market bots</a>
+            </div>
+          </div>
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px;">Resources</div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <a href="/how-it-works">How it works</a>
+              <a href="/methodology/scoring">Scoring detail</a>
+              <a href="/methodology/limitations">Limitations</a>
+              <a href="/methodology/transparency">Transparency</a>
+              <a href="/blog/">Blog</a>
+              <a href="/about">About</a>
+              <a href="/glossary">Glossary</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <a href="/" class="bn-item" data-path="/"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9v12h14V9"/></svg><span>Home</span></a>
+    <a href="/reviews/crypto/" class="bn-item" data-path="/reviews"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 4l8 8 8-8M4 20l8-8 8 8"/></svg><span>Reviews</span></a>
+    <a href="/how-it-works" class="bn-item" data-path="/how-it-works"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5zM5 4v16M9 9h6M9 13h6M9 17h4"/></svg><span>How</span></a>
+    <a href="/blog/" class="bn-item" data-path="/blog"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h16M8 13h8M8 17h5"/></svg><span>Blog</span></a>
+    <a href="/about" class="bn-item" data-path="/about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c0-3.5 3-6 7-6s7 2.5 7 6"/></svg><span>About</span></a>
+  </nav>
+</body>
+</html>

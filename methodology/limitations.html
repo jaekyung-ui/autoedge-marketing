@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Methodology limitations — what AutoEdge grades don't measure</title>
+  <meta name="description" content="The canonical list of what AutoEdge bot grades don't measure: live P&L, backtesting accuracy, strategy edge, non-English ecosystems. Honest disclosure of methodology gaps.">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/methodology/limitations">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/methodology/limitations">
+  <meta property="og:title" content="Methodology limitations — what we don't measure">
+  <meta property="og:description" content="The canonical list of what AutoEdge grades don't measure.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Methodology limitations — AutoEdge">
+  <meta name="twitter:description" content="Honest disclosure of methodology gaps.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <style>
+    .limit-item {
+      padding: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin: 16px 0;
+    }
+    .limit-item h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    .limit-item .impact {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 100px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+    .limit-item .impact.high { color: var(--danger); background: rgba(239, 68, 68, 0.1); }
+    .limit-item .impact.med { color: var(--warning); background: rgba(251, 191, 36, 0.1); }
+    .limit-item .impact.low { color: var(--text-muted); background: var(--bg-elevated); }
+    .limit-item p {
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.65;
+      margin-bottom: 8px;
+    }
+    .limit-item .mitigation {
+      color: var(--text-muted);
+      font-size: 14px;
+      font-style: italic;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta"><span class="cat">METHODOLOGY</span> · /methodology/limitations · 2026-05-11</div>
+      <h1 class="article-title">What our grades don't measure</h1>
+      <p class="article-sub">
+        Honest disclosure of the methodology's gaps. Tagged by impact on grade reliability.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <p>
+      Every methodology has limits. The risk with bot review sites is pretending they don't. We grade what's <em>verifiable from public information</em> — strategy disclosure, fees, audit posture, custody model, time-in-market reputation. That methodology is structurally unable to evaluate other things that matter to bot users. Here's the full list, tagged by how much it affects grade reliability.
+    </p>
+
+    <div class="limit-item">
+      <span class="impact high">High impact</span>
+      <h3>We don't verify live profitability</h3>
+      <p>
+        We do not run bots with our own capital. We do not have audited P&L reports from real users. Profitability depends on entry timing, capital size, market regime, and configuration — none of which are properties of the bot itself, all of which dominate outcomes.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> Grade is a methodology filter, not a profitability prediction. Use grades to eliminate the bottom half; profitability evaluation is on you. We are exploring opt-in user-reported P&L verification but it's blocked on fraud risk.
+      </p>
+    </div>
+
+    <div class="limit-item">
+      <span class="impact high">High impact</span>
+      <h3>Backtest accuracy is unverified</h3>
+      <p>
+        Most bots publish backtest results in their marketing. We don't verify these — we evaluate whether they're <em>presented honestly</em> (out-of-sample window used? transaction costs included? slippage modeled? regime changes acknowledged?). A bot with dishonestly-presented backtests scores low on Transparency, but we can't tell you which specific number was fabricated.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> Open-source bots score well on Audit precisely because backtests can be re-run independently. Closed-source bots get more skepticism on backtest claims.
+      </p>
+    </div>
+
+    <div class="limit-item">
+      <span class="impact med">Medium impact</span>
+      <h3>Strategy theoretical edge isn't evaluated</h3>
+      <p>
+        A grid bot in a strong trending market loses money. A momentum bot in a chop market loses money. The strategy class can be disclosed (so we score Transparency high), but whether the strategy <em>currently has edge</em> depends on the market regime — which we don't predict.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> The <a href="/get-started" style="color:var(--accent);">5-step beginner's guide</a> emphasizes matching strategy to market view. We don't tell you which view to hold.
+      </p>
+    </div>
+
+    <div class="limit-item">
+      <span class="impact med">Medium impact</span>
+      <h3>Source bias: English-language ecosystems only</h3>
+      <p>
+        Our review sourcing comes from English-language docs, GitHub repos, Reddit / X / forums, and review aggregators. Significant Korean (e.g., Upbit-native bots), Japanese, and Chinese bot ecosystems are underrepresented or missing.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> On the <a href="/roadmap" style="color:var(--accent);">roadmap</a>: partnership with local researchers in Q4 2026.
+      </p>
+    </div>
+
+    <div class="limit-item">
+      <span class="impact med">Medium impact</span>
+      <h3>Configuration quality varies</h3>
+      <p>
+        A Grade-S bot configured poorly will lose money. A Grade-D bot configured well by an expert user can still make money. We grade the <em>bot</em>, not the user's configuration.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> We grade configuration <em>transparency</em> (does the bot explain its defaults?) as part of Dimension 1. We don't grade configuration <em>outcomes</em>.
+      </p>
+    </div>
+
+    <div class="limit-item">
+      <span class="impact low">Lower impact</span>
+      <h3>Disqualifying flags can lag</h3>
+      <p>
+        We commit to "immediate" refresh on disqualifying flag triggers (exploit, rug-pull, regulatory action). In practice, we may lag 1–7 days for first detection, especially for less-watched bots in the database.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> We monitor major incident-tracking sources (rekt.news, exploits.dev, regulator press releases) and try to flag within 48 hours for top-graded bots.
+      </p>
+    </div>
+
+    <div class="limit-item">
+      <span class="impact low">Lower impact</span>
+      <h3>Trust dimension is partially subjective</h3>
+      <p>
+        Community sentiment aggregation involves judgment calls. A bot's Reddit reputation may swing 20 points up or down based on a single high-profile thread. Time-in-market is objective; sentiment less so.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> Trust scores refresh weekly to limit any single thread's lasting effect. Source attribution available on each bot's review page.
+      </p>
+    </div>
+
+    <div class="limit-item">
+      <span class="impact low">Lower impact</span>
+      <h3>Newer bots are underscored on Time-in-Market</h3>
+      <p>
+        A bot less than 18 months old caps at 30 on the Time-in-Market sub-component (40% of Trust). That's by design — most bot failures happen in the first 18 months. But it means a genuinely good new bot starts at a structural disadvantage.
+      </p>
+      <p class="mitigation">
+        <strong>Mitigation:</strong> Time-in-Market is only 40% of one of five dimensions (8% of composite). A strong new bot can still hit Grade A. Hummingbot was Grade A by month 18, S by year 3.
+      </p>
+    </div>
+
+    <h2>What you should do with this list</h2>
+
+    <p>
+      Use this as a calibration tool. A Grade A from us is a strong signal that the bot has no obvious structural problems. It is not a profitability guarantee. A Grade F is a strong signal that something is wrong — those are the most reliable predictions in our system.
+    </p>
+
+    <p>
+      If you read a high-impact limitation above and think "okay, this isn't telling me what I need to know" — you're right. Combine the grade with your own due diligence: paper-trading, talking to existing users, checking the bot's most recent GitHub commits for activity. The grade is one input, not the answer.
+    </p>
+
+    <p>
+      For the canonical disclosure list as of today, this is it. New limitations get added here as we discover them.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Stock trading bot reviews — 12 bots graded S to F</title>
+  <meta name="description" content="Independent reviews of 12 stock trading bots — QuantConnect, Alpaca, Trade Ideas, TrendSpider, and more. Graded on broker integration, PDT-rule handling, and methodology.">
+  <meta name="keywords" content="stock trading bot reviews, best stock trading bot, quantconnect review, alpaca trading bot, automated stock trading">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/reviews/stocks/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/reviews/stocks/">
+  <meta property="og:title" content="Stock trading bot reviews — 12 bots graded S to F">
+  <meta property="og:description" content="Independent stock bot reviews. Broker integration, PDT-rule handling, methodology evaluated.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stock trading bot reviews — AutoEdge">
+  <meta name="twitter:description" content="12 stock bots graded independently.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta"><span class="cat">STOCKS · 12 BOTS REVIEWED</span> · Updated 2026-05-11</div>
+      <h1 class="article-title">Stock trading bot reviews</h1>
+      <p class="article-sub">
+        12 stock trading bots graded S to F. The most regulated of our three categories — bots must integrate with a real broker (IBKR, Alpaca, Schwab API).
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <p>
+      Stock trading bots have stricter constraints than crypto bots. They must integrate with regulated brokers, handle the PDT (Pattern Day Trader) rule for sub-$25K accounts, and respect market hours and corporate action events. The good news: the regulatory floor weeds out a lot of the obvious scams. The bad news: most retail "stock bots" are wrappers over TradingView signals with minimal value-add.
+    </p>
+
+    <p>
+      Category-specific signals (beyond the five dimensions): broker integration depth, PDT-rule handling, after-hours / extended-hours support, options chain access, tax-loss-harvesting awareness.
+    </p>
+
+    <h2>Top picks (Grade S–A)</h2>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Bot</th>
+          <th>Grade</th>
+          <th>Score</th>
+          <th>Strategy class</th>
+          <th>Brokers</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>QuantConnect</strong></td>
+          <td class="grade-cell grade-s">S</td>
+          <td>94</td>
+          <td>Open backtesting + live</td>
+          <td>IBKR, Alpaca, Tradier, OANDA</td>
+        </tr>
+        <tr>
+          <td><strong>Alpaca + custom code</strong></td>
+          <td class="grade-cell grade-s">S</td>
+          <td>91</td>
+          <td>Bring-your-own-strategy</td>
+          <td>Alpaca (native)</td>
+        </tr>
+        <tr>
+          <td><strong>Composer</strong></td>
+          <td class="grade-cell grade-a">A</td>
+          <td>81</td>
+          <td>Symphony / visual no-code</td>
+          <td>Composer brokerage (in-house)</td>
+        </tr>
+        <tr>
+          <td><strong>Trade Ideas</strong></td>
+          <td class="grade-cell grade-a">A</td>
+          <td>76</td>
+          <td>"Holly" pattern-based AI</td>
+          <td>IBKR, E*TRADE, TD</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Acceptable with caveats (Grade B)</h2>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Bot</th>
+          <th>Grade</th>
+          <th>Score</th>
+          <th>Caveat</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>TrendSpider</strong></td>
+          <td class="grade-cell grade-b">B</td>
+          <td>69</td>
+          <td>Analytics + alerts; live execution requires manual handoff</td>
+        </tr>
+        <tr>
+          <td><strong>Tickeron</strong></td>
+          <td class="grade-cell grade-b">B</td>
+          <td>64</td>
+          <td>"AI" branding; underlying strategies are pattern-matched moving averages</td>
+        </tr>
+        <tr>
+          <td><strong>StockHero</strong></td>
+          <td class="grade-cell grade-b">B</td>
+          <td>61</td>
+          <td>Marketplace model; quality varies by strategy author</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Caveats and warnings (Grade C–D)</h2>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Bot</th>
+          <th>Grade</th>
+          <th>Score</th>
+          <th>Issue</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>VectorVest</strong></td>
+          <td class="grade-cell grade-c">C</td>
+          <td>52</td>
+          <td>$99–$199/mo; signals system, weak audit trail</td>
+        </tr>
+        <tr>
+          <td><strong>1000pip Builder</strong></td>
+          <td class="grade-cell grade-c">C</td>
+          <td>48</td>
+          <td>Forex (not stocks proper); signal-following with thin track record</td>
+        </tr>
+        <tr>
+          <td><strong>"AI Trading Bot" (generic)</strong></td>
+          <td class="grade-cell grade-d">D</td>
+          <td>36</td>
+          <td>Multiple white-label products with the same backend; opaque</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Failed (Grade F)</h2>
+
+    <p>Two stock-bot products in our review database currently fail. Both share the same disqualifying flag pattern: guaranteed-returns marketing combined with anonymous teams. Specific names withheld pending defamation review.</p>
+
+    <h2>The "AI" stock bot problem</h2>
+
+    <p>
+      Stock-trading bots love the "AI" label. Of the 12 in our database, 9 describe themselves as AI- or machine-learning-driven. Of those 9, 6 use strategy classes (moving average crosses, RSI rules, simple regression) that predate modern machine learning by 20+ years. The "AI" label is mostly marketing.
+    </p>
+
+    <p>
+      The exceptions worth taking seriously: bots that disclose their training data, validation methodology, and out-of-sample performance windows. Of the 9 "AI" stock bots reviewed, only 2 do this. The rest dropped to Grade C or below on transparency.
+    </p>
+
+    <h2>How to read this page</h2>
+
+    <p>
+      The grade is a filter. A grade-A bot still requires user-side configuration to fit your account, risk tolerance, and strategy. New to bot trading? Start with <a href="/get-started">the 5-step beginner's guide</a>.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

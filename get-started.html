@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>How to start with a trading bot — beginner's guide</title>
+  <meta name="description" content="A 5-step beginner's guide to starting with an algorithmic trading bot. Pick a strategy, evaluate the bot, secure your API keys, paper-trade first, deploy small.">
+  <meta name="keywords" content="how to start trading bot, trading bot beginner guide, first trading bot setup, automated trading getting started">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/get-started">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/get-started">
+  <meta property="og:title" content="How to start with a trading bot — beginner's guide">
+  <meta property="og:description" content="5-step setup from picking a strategy to deploying live with small capital.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trading bot beginner guide — AutoEdge">
+  <meta name="twitter:description" content="5-step setup for your first trading bot.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to start with an algorithmic trading bot",
+    "description": "Five-step guide to selecting, evaluating, and deploying your first trading bot.",
+    "totalTime": "PT2H",
+    "step": [
+      {"@type":"HowToStep","position":1,"name":"Decide what strategy fits your market view","text":"Match strategy type to your market thesis — grid for sideways, momentum for trending, DCA for long-term."},
+      {"@type":"HowToStep","position":2,"name":"Evaluate the bot against the AutoEdge methodology","text":"Check the five dimensions and disqualifying flags before signing up."},
+      {"@type":"HowToStep","position":3,"name":"Set up API keys with trade-only permissions","text":"Never grant withdrawal permission to a bot. Always use trade-only API keys."},
+      {"@type":"HowToStep","position":4,"name":"Paper-trade for at least 30 days","text":"Run the bot against simulated capital before deploying real funds."},
+      {"@type":"HowToStep","position":5,"name":"Deploy with 5% of your trading capital first","text":"Start small. Scale up only after seeing live results across a full market cycle."}
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .step-block {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin: 20px 0;
+      position: relative;
+    }
+    .step-block .num-tag {
+      position: absolute;
+      top: -16px;
+      left: 24px;
+      background: var(--bg);
+      border: 1px solid var(--border-bright);
+      border-radius: 100px;
+      padding: 4px 14px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .step-block h3 {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 500;
+      margin: 12px 0 12px;
+    }
+    .step-block p {
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+    .step-block ul { margin-left: 20px; color: var(--text-muted); }
+    .step-block li { padding: 4px 0; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta"><span class="cat">BEGINNER GUIDE</span> · ~10 min read · 2026-05-11</div>
+      <h1 class="article-title">How to start with a trading bot</h1>
+      <p class="article-sub">A 5-step guide that costs you nothing to read, written by people who don't make money when you sign up.</p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <p>
+      Most "getting started with trading bots" articles you'll find online lead you to a signup flow at the affiliate-paying bot of choice. This one doesn't. We'll walk through the framework for evaluating <em>any</em> bot, then you can apply it to whichever one fits your situation.
+    </p>
+
+    <p>
+      Two minutes of setup time on this page can save you 6 months of paying a bot subscription that turns out to be poorly suited to your strategy.
+    </p>
+
+    <div class="step-block">
+      <span class="num-tag">Step 1 · 10 minutes</span>
+      <h3>Decide what strategy fits your market view</h3>
+      <p>
+        Don't pick a bot first. Pick a <em>strategy</em>, then find a bot that runs it well. The mismatch between strategy and market regime is the #1 reason retail bot users lose money.
+      </p>
+      <ul>
+        <li><strong style="color:var(--text)">Sideways market view</strong> — grid bots, market-makers. Profitable when price oscillates, painful in trends.</li>
+        <li><strong style="color:var(--text)">Trending market view</strong> — momentum bots, trend-followers. Profitable in directional moves, painful in chop.</li>
+        <li><strong style="color:var(--text)">"I don't know which way" view</strong> — DCA bots. Reduce timing risk, accept market beta.</li>
+        <li><strong style="color:var(--text)">Liquidity provision view</strong> — market-makers, especially on prediction markets or low-volume crypto pairs.</li>
+      </ul>
+      <p>
+        If you don't have a market view, the answer isn't "let the bot decide." It's: don't run a bot yet. Paper-trade your own strategy until you have a view.
+      </p>
+    </div>
+
+    <div class="step-block">
+      <span class="num-tag">Step 2 · 15 minutes</span>
+      <h3>Evaluate the bot against the AutoEdge methodology</h3>
+      <p>
+        Once you know what strategy you want, look at bots that run it. For each candidate, check the five dimensions and the four disqualifying flags:
+      </p>
+      <ul>
+        <li>Is the strategy <strong style="color:var(--text)">explicitly disclosed</strong> in docs (not "proprietary AI")?</li>
+        <li>Are <strong style="color:var(--text)">fees public</strong> on the landing page (no "contact sales")?</li>
+        <li>Is the <strong style="color:var(--text)">code open or audited</strong>?</li>
+        <li>Does it use <strong style="color:var(--text)">non-custodial API keys</strong> (not deposit-to-bot-wallet)?</li>
+        <li>Does the team have <strong style="color:var(--text)">at least one doxxed founder</strong>?</li>
+      </ul>
+      <p>
+        Any "no" on the disqualifying-flag set (anonymous team, custodial + unaudited, rug history, guaranteed returns) — drop the candidate.
+      </p>
+    </div>
+
+    <div class="step-block">
+      <span class="num-tag">Step 3 · 20 minutes</span>
+      <h3>Set up API keys with trade-only permissions</h3>
+      <p>
+        Critical: never grant a bot permission to withdraw funds. On every major exchange, API key creation lets you choose granular permissions:
+      </p>
+      <ul>
+        <li><strong style="color:var(--text)">Read</strong> — bot can see your balances and positions (needed)</li>
+        <li><strong style="color:var(--text)">Trade</strong> — bot can place orders (needed)</li>
+        <li><strong style="color:var(--text)">Withdraw</strong> — bot can move funds off the exchange (NEVER grant)</li>
+      </ul>
+      <p>
+        IP whitelisting is also worth setting up — even with trade-only keys, a leaked key can let an attacker churn your account into a market-making loop and bleed you on fees.
+      </p>
+    </div>
+
+    <div class="step-block">
+      <span class="num-tag">Step 4 · 30 days</span>
+      <h3>Paper-trade for at least 30 days</h3>
+      <p>
+        Most reputable bots offer a paper-trading mode that simulates execution without real capital. Use it. 30 days is enough to see how the bot behaves in different market conditions and to catch obvious bugs in your configuration.
+      </p>
+      <p>
+        Things to watch for during paper-trade:
+      </p>
+      <ul>
+        <li>Does the bot place trades at the expected frequency?</li>
+        <li>Are entries / exits where you'd expect given the strategy?</li>
+        <li>Does the bot handle market gaps, weekends, or exchange downtime gracefully?</li>
+        <li>Are the fees (in simulation) eating into profits more than expected?</li>
+      </ul>
+      <p>
+        Paper-trading isn't perfect — slippage, fills on illiquid pairs, and API latency don't always model accurately. But it catches 80% of configuration and expectation mismatches.
+      </p>
+    </div>
+
+    <div class="step-block">
+      <span class="num-tag">Step 5 · Indefinite</span>
+      <h3>Deploy with 5% of your trading capital first</h3>
+      <p>
+        After 30 days of acceptable paper-trade results, switch to live mode with a small fraction of your capital — 5% is a reasonable starting point. Run for at least one full market cycle (typically a quarter) before scaling up.
+      </p>
+      <ul>
+        <li>If 5% live behaves like 100% paper, that's a green signal — but still scale slowly.</li>
+        <li>If 5% live diverges from paper-trade results, there's a slippage or fee assumption that didn't model. Don't scale.</li>
+        <li>If 5% live loses money, the bot's strategy doesn't fit current market regime. Stop, paper-trade again in the new conditions, or switch strategies.</li>
+      </ul>
+      <p>
+        The capital allocation rule: never have more deployed in bots than you'd be comfortable losing entirely overnight. Bot failures (exploits, exchange hacks, strategy collapse) happen suddenly and don't always allow time to react.
+      </p>
+    </div>
+
+    <h2>What this guide doesn't tell you</h2>
+
+    <p>
+      This guide is the framework, not the answer. We're not going to tell you which specific bot to sign up for — that depends on your market, your capital, your strategy, your jurisdiction, and your risk tolerance. What we will tell you: <a href="/reviews/crypto/">here are the 24 crypto bots we've reviewed</a>, here are the dimension scores, and here are the failing grades to avoid.
+    </p>
+
+    <p>
+      If you read three of our reviews, you'll have a much better mental model for distinguishing a real bot from a marketing campaign. That's the whole point.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
