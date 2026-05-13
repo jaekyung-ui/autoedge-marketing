@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hummingbot review 2026 — Grade S, the open-source standard</title>
+  <meta name="description" content="Hummingbot review by AutoEdge — Grade S (91/100). Open-source market-making bot for CEX and DEX. The category benchmark on transparency and custody.">
+  <meta name="keywords" content="hummingbot review, hummingbot 2026, market making bot, open source crypto bot, hummingbot vs 3commas">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/reviews/crypto/hummingbot/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/reviews/crypto/hummingbot/">
+  <meta property="og:title" content="Hummingbot review 2026 — Grade S, the open-source standard">
+  <meta property="og:description" content="Grade S (91/100). Open-source market-making across 30+ venues. Self-hosted, non-custodial.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hummingbot review 2026 — AutoEdge">
+  <meta name="twitter:description" content="Grade S (91/100). The open-source market-making benchmark.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "itemReviewed": {
+      "@type": "SoftwareApplication",
+      "name": "Hummingbot",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Linux, macOS, Windows (Docker)"
+    },
+    "author": { "@type": "Organization", "name": "AutoEdge" },
+    "reviewRating": { "@type": "Rating", "ratingValue": "91", "bestRating": "100" },
+    "datePublished": "2026-05-11"
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/tools/polymarket-tracker/">Tools</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta">
+        <span class="cat">REVIEW · CRYPTO</span> · 2026-05-11 · 7 min read
+      </div>
+      <h1 class="article-title">Hummingbot review 2026: Grade S</h1>
+      <p class="article-sub">
+        Score: 91/100. The open-source market-making framework. Self-hosted, MIT-licensed Python core, connectors for 30+ CEX and DEX venues. This is the bot every other bot quietly benchmarks against on transparency.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <div class="disclosure">
+      <strong>Affiliate disclosure</strong>
+      AutoEdge has no affiliate relationship with Hummingbot or Hummingbot Foundation. There is nothing to monetize — the software is free, open source, and self-hosted. Links go directly to hummingbot.org.
+    </div>
+
+    <h2>Summary grade</h2>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Dimension</th>
+          <th>Score</th>
+          <th>Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Transparency</td><td>98</td><td>Full source on GitHub, MIT/Apache-2.0 components, strategies documented down to the order-placement loop.</td></tr>
+        <tr><td>Fees</td><td>95</td><td>Free to run. Optional paid tier (Hummingbot Miner / Foundation services) is unrelated to core bot use.</td></tr>
+        <tr><td>Audit</td><td>88</td><td>No single paid audit, but the code has been read, forked, and adversarially probed by thousands of operators since 2019.</td></tr>
+        <tr><td>Custody</td><td>95</td><td>Self-hosted. You run the container. API keys live on your machine. No platform custody at any layer.</td></tr>
+        <tr><td>Trust</td><td>80</td><td>Originally CoinAlpha, now governed by Hummingbot Foundation. Doxxed maintainers, public roadmap, 6+ year track record without a custody-relevant incident.</td></tr>
+        <tr><td><strong>Composite</strong></td><td><strong class="grade-cell grade-s">S · 91</strong></td><td>Best-in-class on transparency and custody. The cost is operational complexity.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What Hummingbot does well</h2>
+
+    <ul>
+      <li><strong>Auditable end-to-end.</strong> Every strategy — pure market making, cross-exchange market making, AMM arb, liquidity mining — is implemented in Python you can read in a single afternoon. There are no black-box "AI" modes whose behavior you cannot inspect.</li>
+      <li><strong>Broadest venue coverage we tested.</strong> 30+ connectors across CEX (Binance, Kraken, OKX, Bybit, KuCoin, Gate) and DEX (Uniswap v2/v3, dYdX, Curve, Jupiter, Balancer). The DEX layer is the differentiator — no closed-source bot in our review set matches it.</li>
+      <li><strong>True non-custodial architecture.</strong> The bot runs on your hardware (or your VPS). API keys and wallet keys never leave your environment. There is no central service that could be breached the way a SaaS bot's key store can be.</li>
+      <li><strong>Strategy primitives, not preset packages.</strong> Hummingbot ships building blocks (order books, spreads, hedging legs) rather than "click this strategy to print money" presets. This is a feature, not a bug — it forces you to understand what the bot is doing before you run it.</li>
+      <li><strong>Foundation governance.</strong> The Hummingbot Foundation is a separate legal entity stewarding the codebase. Maintainer changes don't kill the project.</li>
+    </ul>
+
+    <h2>What keeps it from a perfect score</h2>
+
+    <h3>Operational complexity is real</h3>
+
+    <p>
+      You will be in a terminal. You will edit YAML config files. You will read logs when something stalls. If you're not comfortable with Docker, an SSH session, or reading a Python stack trace, Hummingbot will frustrate you long before it makes you any money. This is the single biggest reason a beginner should not pick Hummingbot first.
+    </p>
+
+    <h3>No formal third-party audit</h3>
+
+    <p>
+      Despite the code being open, there is no published security audit by a firm like Trail of Bits or Halborn. Open source plus community review is not the same as a paid adversarial audit. We score Audit at 88, not 95, for this reason. In practice the open codebase plus the very large operator base mitigates most of the risk an audit would catch — but the formal posture is still missing.
+    </p>
+
+    <h3>Market making is harder than it looks</h3>
+
+    <p>
+      The Hummingbot scoring is about the <em>tool</em>, not the <em>strategy</em>. A grade-S tool running a bad strategy in a hostile market regime will lose money. The default pure-market-making config will get adversely-selected on most retail-volume CEX pairs. This is true of all market-making bots; Hummingbot is honest about it in the docs, but new users still discover it the expensive way.
+    </p>
+
+    <h2>When Hummingbot is the right pick</h2>
+
+    <ul>
+      <li>You want to run market-making strategies and care more about being able to read the code than about a polished GUI.</li>
+      <li>You're operating across CEX + DEX and need DEX connectors that closed-source bots simply do not have.</li>
+      <li>You're a quant or developer who would rather extend a strategy in Python than fight a SaaS configuration UI.</li>
+      <li>Your threat model rejects centralized SaaS API-key custody outright. (See the <a href="/vs-3commas">2022 3Commas API-leak incident</a> for the reason this matters.)</li>
+    </ul>
+
+    <h2>When to pick something else</h2>
+
+    <ul>
+      <li><strong>You're new to bot trading.</strong> Start with <a href="/reviews/crypto/pionex/">Pionex</a> (Grade A) — exchange-native, preset grid bots, no infrastructure to maintain.</li>
+      <li><strong>You want multi-strategy backtesting and hyperparameter optimization.</strong> <a href="/reviews/crypto/freqtrade/">Freqtrade</a> (Grade S) is the better tool — it's built around the backtest/hyperopt loop, which Hummingbot deliberately is not.</li>
+      <li><strong>You only need grid bots across a few CEX accounts.</strong> <a href="/reviews/crypto/bitsgap/">Bitsgap</a> (Grade A) is fine if you accept the subscription cost in exchange for not maintaining infrastructure.</li>
+    </ul>
+
+    <h2>Cost reality check</h2>
+
+    <p>
+      Hummingbot itself is free. The realistic running cost is a small VPS (around $5–$15/month for a single-pair operator, more if you're running many strategies in parallel) plus your time. The Foundation's optional services (Hummingbot Miner, governance proposals) are separate from running the bot.
+    </p>
+
+    <p>
+      Compared to a <a href="/vs-3commas">3Commas Pro subscription</a> at ~$50/month, a self-hosted Hummingbot pays for itself in month one — provided your time is also free, which it isn't. The honest tradeoff is dollars vs. hours.
+    </p>
+
+    <h2>The honest take</h2>
+
+    <p>
+      Hummingbot is the bot we benchmark every other crypto bot against on Transparency and Custody. Nothing else in the review set comes close. If you have the technical comfort to run it, there is no defensible reason to pick a closed-source SaaS bot over Hummingbot on those two dimensions.
+    </p>
+
+    <p>
+      Grade S is not "you will make money." Grade S is "the tool is not the limiting factor." If you lose money with Hummingbot, the loss came from your strategy or the market, not from the bot misrepresenting what it does. That separation is the whole point of an S grade.
+    </p>
+
+    <h2>Alternatives in the same tier</h2>
+
+    <ul>
+      <li><strong><a href="/reviews/crypto/freqtrade/">Freqtrade</a> (Grade S, 90/100)</strong> — open-source, multi-strategy, backtest-first.</li>
+      <li><strong><a href="/reviews/crypto/pionex/">Pionex</a> (Grade A, 82/100)</strong> — exchange-native, much simpler, custodial tradeoff.</li>
+      <li><strong><a href="/reviews/crypto/bitsgap/">Bitsgap</a> (Grade A, 78/100)</strong> — SaaS grid bot, multi-exchange.</li>
+    </ul>
+
+    <p>
+      Full crypto bot category: <a href="/reviews/crypto/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">/reviews/crypto/</a>.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

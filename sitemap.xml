@@ -44,9 +44,33 @@
   </url>
   <url>
     <loc>https://autoedge-marketing.vercel.app/reviews/crypto/</loc>
-    <lastmod>2026-05-11</lastmod>
+    <lastmod>2026-05-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://autoedge-marketing.vercel.app/reviews/crypto/hummingbot/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://autoedge-marketing.vercel.app/reviews/crypto/freqtrade/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://autoedge-marketing.vercel.app/reviews/crypto/pionex/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://autoedge-marketing.vercel.app/reviews/crypto/bitsgap/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://autoedge-marketing.vercel.app/reviews/stocks/</loc>

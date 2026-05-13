@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Freqtrade review 2026 — Grade S, backtest-first crypto bot</title>
+  <meta name="description" content="Freqtrade review by AutoEdge — Grade S (90/100). Open-source Python trading bot built around rigorous backtesting and hyperopt. The serious quant's first choice.">
+  <meta name="keywords" content="freqtrade review, freqtrade 2026, open source trading bot, freqtrade vs hummingbot, python crypto bot">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/reviews/crypto/freqtrade/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/reviews/crypto/freqtrade/">
+  <meta property="og:title" content="Freqtrade review 2026 — Grade S, backtest-first crypto bot">
+  <meta property="og:description" content="Grade S (90/100). Open-source, multi-strategy, backtest- and hyperopt-first.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Freqtrade review 2026 — AutoEdge">
+  <meta name="twitter:description" content="Grade S (90/100). Backtest-first open-source crypto bot.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Review",
+    "itemReviewed": {
+      "@type": "SoftwareApplication",
+      "name": "Freqtrade",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Linux, macOS, Windows (Docker)"
+    },
+    "author": { "@type": "Organization", "name": "AutoEdge" },
+    "reviewRating": { "@type": "Rating", "ratingValue": "90", "bestRating": "100" },
+    "datePublished": "2026-05-11"
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/tools/polymarket-tracker/">Tools</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="/reviews/crypto/" class="nav-cta">Browse 47 bots →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <div class="article-meta">
+        <span class="cat">REVIEW · CRYPTO</span> · 2026-05-11 · 7 min read
+      </div>
+      <h1 class="article-title">Freqtrade review 2026: Grade S</h1>
+      <p class="article-sub">
+        Score: 90/100. Open-source Python trading bot built around the backtest → hyperopt → dry-run → live loop. If your strategy can't survive Freqtrade's backtester, it doesn't deserve real capital.
+      </p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <div class="disclosure">
+      <strong>Affiliate disclosure</strong>
+      AutoEdge has no affiliate relationship with Freqtrade or its maintainers. The project is free and self-hosted; there is no commercial entity to monetize.
+    </div>
+
+    <h2>Summary grade</h2>
+
+    <table class="review-table">
+      <thead>
+        <tr>
+          <th>Dimension</th>
+          <th>Score</th>
+          <th>Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Transparency</td><td>99</td><td>GPLv3 source. Strategies, indicators, and order logic are all readable Python.</td></tr>
+        <tr><td>Fees</td><td>100</td><td>Free. No paid tier, no premium features. You pay exchange fees only.</td></tr>
+        <tr><td>Audit</td><td>85</td><td>No paid third-party audit. Code is widely forked and reviewed; the backtesting engine is the most adversarially tested component.</td></tr>
+        <tr><td>Custody</td><td>95</td><td>Self-hosted. API keys live in your config on your machine.</td></tr>
+        <tr><td>Trust</td><td>71</td><td>Lead maintainer is pseudonymous. Mitigated by 7+ year track record, 30k+ GitHub stars, very active issue tracker. We do not give pseudonymous maintainers a full pass, hence 71.</td></tr>
+        <tr><td><strong>Composite</strong></td><td><strong class="grade-cell grade-s">S · 90</strong></td><td>The strongest backtest tooling in the open-source set. Trust is the only dimension under 85.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What Freqtrade does well</h2>
+
+    <ul>
+      <li><strong>Backtesting that is taken seriously.</strong> Freqtrade's backtest engine handles realistic order fills, stoploss timing, multi-pair portfolio constraints, and walk-forward analysis. Most SaaS bots can't backtest at all; the ones that can almost universally cut corners on fill simulation.</li>
+      <li><strong>Hyperopt is built in.</strong> Bayesian hyperparameter optimization over your strategy parameters, with proper train/test splits. This is the right way to tune. It is also the right way to <em>discover that your strategy doesn't have edge</em>, which is the more important outcome.</li>
+      <li><strong>Dry-run mode is first class.</strong> You can run the same strategy code in paper-trading mode against live market data before risking any capital. The dry-run results match live execution in our testing.</li>
+      <li><strong>Plottable everything.</strong> Indicator overlays, entry/exit markers, drawdown curves — Freqtrade produces them automatically. Forces you to look at what your strategy is actually doing.</li>
+      <li><strong>Telegram and REST control.</strong> Reasonable operational surface for a self-hosted bot. You can pause, force-exit, and inspect open trades from your phone.</li>
+    </ul>
+
+    <h2>What keeps it from a perfect score</h2>
+
+    <h3>Pseudonymous lead maintainer</h3>
+
+    <p>
+      Freqtrade is largely led by a maintainer who goes by "xmatthias" and is not publicly doxxed. We take this seriously in scoring. The mitigations are real — the codebase is open, the project history is long, and a malicious maintainer would have to evade thousands of operators reading commit diffs — but pseudonymity at the lead-maintainer level is not the same as a doxxed team. Trust caps at 71.
+    </p>
+
+    <h3>You will write Python</h3>
+
+    <p>
+      Freqtrade ships a strategy class structure. You will subclass it. You will define <code>populate_indicators</code>, <code>populate_entry_trend</code>, <code>populate_exit_trend</code>. If you're looking for a no-code product, this isn't it and isn't trying to be. The sample strategies are useful starting points, not turnkey solutions.
+    </p>
+
+    <h3>Strategy market is a minefield</h3>
+
+    <p>
+      Freqtrade has a vibrant ecosystem of community-shared strategies. Most of them are overfit to a specific historical window and will lose money out-of-sample. The tool gives you everything you need to detect overfitting; you have to actually use those tools. This is not Freqtrade's fault, but it's the most common way new users lose money with it.
+    </p>
+
+    <h2>When Freqtrade is the right pick</h2>
+
+    <ul>
+      <li>You want to develop your own strategy and you need real backtesting and hyperopt to validate it.</li>
+      <li>You're a Python user already and the strategy-class pattern is natural to you.</li>
+      <li>You're running on CEX (Binance, Kraken, OKX, KuCoin, Bybit and others via the ccxt connector layer).</li>
+      <li>You explicitly want a single-strategy or small-portfolio bot rather than a market-making framework.</li>
+    </ul>
+
+    <h2>When to pick something else</h2>
+
+    <ul>
+      <li><strong>You want market making on DEX venues.</strong> <a href="/reviews/crypto/hummingbot/">Hummingbot</a> (Grade S) — Freqtrade is not designed for the market-making strategy class.</li>
+      <li><strong>You want a GUI and don't want to write Python.</strong> <a href="/reviews/crypto/pionex/">Pionex</a> (Grade A) or <a href="/reviews/crypto/bitsgap/">Bitsgap</a> (Grade A) are the realistic alternatives.</li>
+      <li><strong>You need backtest-rigorous strategies but on stocks, not crypto.</strong> Freqtrade is crypto-only. See <a href="/reviews/stocks/">/reviews/stocks/</a> for the equivalent picks.</li>
+    </ul>
+
+    <h2>Cost reality check</h2>
+
+    <p>
+      The software is free. Realistic operating cost: a small VPS ($5–$15/month) and your time. The hyperopt step is CPU-bound — if you're running large parameter searches you may want a beefier machine for that step specifically, but live trading runs on minimal hardware.
+    </p>
+
+    <h2>The honest take</h2>
+
+    <p>
+      Freqtrade is one of two open-source bots in our review set that we'd defend as Grade S, and the only one whose primary value proposition is the backtest/hyperopt loop. If you take strategy validation seriously, you will eventually end up using either Freqtrade or you'll roll your own equivalent in pandas + ccxt, which is a much bigger commitment.
+    </p>
+
+    <p>
+      The 71 on Trust is honest, not a flag-waving warning. It reflects the structural fact that we cannot personally vouch for an anonymous maintainer the way we can for a doxxed founding team. The project has earned the benefit of the doubt operationally — but the score reflects the underlying posture, not the operational history alone.
+    </p>
+
+    <h2>Alternatives in the same tier</h2>
+
+    <ul>
+      <li><strong><a href="/reviews/crypto/hummingbot/">Hummingbot</a> (Grade S, 91/100)</strong> — open-source, market-making focused, CEX + DEX.</li>
+      <li><strong><a href="/reviews/crypto/pionex/">Pionex</a> (Grade A, 82/100)</strong> — exchange-native, no infrastructure required.</li>
+      <li><strong><a href="/reviews/crypto/bitsgap/">Bitsgap</a> (Grade A, 78/100)</strong> — SaaS grid bot, multi-exchange.</li>
+    </ul>
+
+    <p>
+      Full crypto bot category: <a href="/reviews/crypto/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">/reviews/crypto/</a>.
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span>Updated weekly</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory. Not affiliated with or endorsed by any reviewed bot. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

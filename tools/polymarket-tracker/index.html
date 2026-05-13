@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Polymarket sports tracker — 1,991 sharp wallets, ranked | AutoEdge</title>
+  <meta name="description" content="Free Polymarket sports leaderboard tracking 1,991 wallets by realized 30-day ROI. Bot/insider/anomaly labeled. Updated every 2 minutes. Built by AutoEdge.">
+  <meta name="keywords" content="polymarket tracker, polymarket leaderboard, polymarket sharp wallets, sports prediction market, polymarket sports">
+  <link rel="canonical" href="https://autoedge-marketing.vercel.app/tools/polymarket-tracker/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoedge-marketing.vercel.app/tools/polymarket-tracker/">
+  <meta property="og:title" content="Polymarket sports tracker — 1,991 sharp wallets, ranked">
+  <meta property="og:description" content="1,991 wallets ranked by realized 30-day ROI. Bot/insider/anomaly labeled. Updated every 2 min.">
+  <meta property="og:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Polymarket sports tracker — AutoEdge">
+  <meta name="twitter:description" content="1,991 wallets ranked by realized 30-day ROI. Free, no signup.">
+  <meta name="twitter:image" content="https://autoedge-marketing.vercel.app/assets/og-default.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "AutoEdge Polymarket Tracker",
+    "url": "https://autoedge-marketing.vercel.app/tools/polymarket-tracker/",
+    "description": "A leaderboard and signal tracker for the sharpest wallets on Polymarket sports markets.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "AutoEdge" }
+  }
+  </script>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <style>
+    .tool-hero { padding: 60px 0 40px; border-bottom: 1px solid var(--border); }
+    .tool-eyebrow {
+      font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 16px;
+    }
+    .tool-h1 { font-family: var(--font-serif); font-size: clamp(36px, 5vw, 56px); line-height: 1.05; margin: 0 0 18px; font-weight: 600; }
+    .tool-h1 em { font-style: italic; color: var(--accent); }
+    .tool-sub { font-size: 18px; line-height: 1.55; color: var(--text-muted); max-width: 720px; margin: 0 0 28px; }
+    .tool-cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 36px; }
+    .tool-btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: #0a0a0a; padding: 14px 22px;
+      border-radius: 8px; font-weight: 600; text-decoration: none;
+      transition: transform 0.15s;
+    }
+    .tool-btn-primary:hover { transform: translateY(-1px); }
+    .tool-btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1px solid var(--border); color: var(--text); padding: 14px 22px;
+      border-radius: 8px; text-decoration: none;
+    }
+    .tool-stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 16px; margin-top: 28px;
+    }
+    .tool-stat {
+      background: var(--card-bg); border: 1px solid var(--border);
+      border-radius: 10px; padding: 16px 18px;
+    }
+    .tool-stat-val { display: block; font-family: var(--font-mono); font-size: 24px; font-weight: 600; color: var(--text); }
+    .tool-stat-val.violet { color: var(--accent); }
+    .tool-stat-val.green { color: #10b981; }
+    .tool-stat-lbl { display: block; font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 6px; }
+
+    .tier-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 24px 0; }
+    .tier-badge {
+      font-family: var(--font-mono); font-size: 12px; padding: 6px 12px;
+      border-radius: 999px; border: 1px solid; background: rgba(255,255,255,0.02);
+    }
+    .tier-challenger { color: #a855f7; border-color: #a855f7; }
+    .tier-diamond    { color: #06b6d4; border-color: #06b6d4; }
+    .tier-platinum   { color: #10b981; border-color: #10b981; }
+    .tier-gold       { color: #f59e0b; border-color: #f59e0b; }
+    .tier-silver     { color: #94a3b8; border-color: #94a3b8; }
+    .tier-bronze     { color: #ea7c4a; border-color: #ea7c4a; }
+
+    .signal-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px; margin: 20px 0 8px;
+    }
+    .signal-card {
+      background: var(--card-bg); border: 1px solid var(--border);
+      border-radius: 10px; padding: 18px;
+    }
+    .signal-tag {
+      font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.05em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 10px; display: inline-block;
+    }
+    .signal-tag.warn { color: #fbbf24; }
+    .signal-title { font-size: 15px; line-height: 1.4; margin: 4px 0 12px; font-weight: 500; }
+    .signal-meta { display: flex; gap: 14px; font-size: 13px; color: var(--text-muted); }
+    .signal-meta .num { color: var(--text); font-family: var(--font-mono); font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo"><span class="logo-dot"></span>AutoEdge</a>
+      <div class="nav-links">
+        <a href="/reviews/crypto/">Reviews</a>
+        <a href="/tools/polymarket-tracker/">Tools</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/blog/">Blog</a>
+        <a href="/about">About</a>
+        <a href="https://polyranks.io/ranking" class="nav-cta">Live leaderboard →</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="tool-hero">
+    <div class="container">
+      <div class="tool-eyebrow">AutoEdge Tool · Polymarket sports tracker · Updated every 2 min</div>
+      <h1 class="tool-h1">Follow the <em>sharpest money</em> on Polymarket sports.</h1>
+      <p class="tool-sub">
+        AutoEdge ranks 1,991 wallets by realized 30-day ROI on closed Polymarket sports positions. See who's moving markets before the odds catch up — for free, with the methodology fully disclosed.
+      </p>
+      <div class="tool-cta-row">
+        <a href="https://polyranks.io/ranking" class="tool-btn-primary">
+          See the top 10 sharps live <span aria-hidden="true">→</span>
+        </a>
+        <a href="#methodology" class="tool-btn-secondary">How the ranking works</a>
+      </div>
+
+      <div class="tool-stats">
+        <div class="tool-stat">
+          <span class="tool-stat-val">1,991</span>
+          <span class="tool-stat-lbl">Qualifying wallets</span>
+        </div>
+        <div class="tool-stat">
+          <span class="tool-stat-val">30d</span>
+          <span class="tool-stat-lbl">Rolling window</span>
+        </div>
+        <div class="tool-stat">
+          <span class="tool-stat-val green">100%</span>
+          <span class="tool-stat-lbl">Free, no signup</span>
+        </div>
+        <div class="tool-stat">
+          <span class="tool-stat-val violet">2m</span>
+          <span class="tool-stat-lbl">Update frequency</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <h2>Live signals — what the tracker surfaces</h2>
+
+    <p>
+      Raw ROI is a starting point, not a finish line. The tracker watches for pattern signals across the ranked wallet set so you don't have to refresh leaderboards yourself.
+    </p>
+
+    <div class="signal-grid">
+      <div class="signal-card">
+        <span class="signal-tag">EPL · Sharp cluster</span>
+        <h3 class="signal-title">7 Challenger wallets bought YES on "Liverpool to beat Arsenal"</h3>
+        <div class="signal-meta">
+          <span>Avg entry <span class="num">41%</span></span>
+          <span>Combined <span class="num">$127K</span></span>
+        </div>
+      </div>
+      <div class="signal-card">
+        <span class="signal-tag">NBA · Early move</span>
+        <h3 class="signal-title">Diamond+ wallets entered Lakers ML 4hr before line moved</h3>
+        <div class="signal-meta">
+          <span>Edge captured <span class="num">+12pt</span></span>
+          <span>5 wallets</span>
+        </div>
+      </div>
+      <div class="signal-card">
+        <span class="signal-tag warn">Anomaly · Outlier</span>
+        <h3 class="signal-title">Wallet 0xf7c4...5919 hit 99.2% on 1,499 resolved trades</h3>
+        <div class="signal-meta">
+          <span>Copyability <span class="num">23/100</span></span>
+          <span>Flagged</span>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-size: 14px; color: var(--text-muted); margin-top: 4px;">
+      Live signal feed at <a href="https://polyranks.io/" style="color:var(--accent); border-bottom:1px solid rgba(167,139,250,0.3);">polyranks.io</a>. Updates every two minutes as new fills hit the chain.
+    </p>
+
+    <h2>The tier system</h2>
+
+    <p>
+      Wallets are bucketed by their composite score percentile within the qualifying set. The point of tiers is to make "top 5%" actionable at a glance without staring at raw scores.
+    </p>
+
+    <div class="tier-row">
+      <span class="tier-badge tier-challenger">Challenger · Top 1%</span>
+      <span class="tier-badge tier-diamond">Diamond · 5%</span>
+      <span class="tier-badge tier-platinum">Platinum · 15%</span>
+      <span class="tier-badge tier-gold">Gold · 40%</span>
+      <span class="tier-badge tier-silver">Silver · 75%</span>
+      <span class="tier-badge tier-bronze">Bronze · Rest</span>
+    </div>
+
+    <h2 id="methodology">How a wallet gets ranked</h2>
+
+    <h3>Qualification</h3>
+    <p>A wallet enters the leaderboard only after meeting both criteria over the rolling 30-day window:</p>
+    <ul>
+      <li>Bet ≥ <strong>$10</strong> total matched volume</li>
+      <li>Across ≥ <strong>5 distinct matches</strong></li>
+      <li>Window is rolling — older trades drop off automatically</li>
+      <li>Daily ROI snapshots are kept indefinitely for backtest reference</li>
+    </ul>
+
+    <h3>Score formula</h3>
+    <p style="font-family: var(--font-mono); font-size: 13px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px; margin: 12px 0 20px;">
+      Score = Realized ROI × Win Rate × log(Sample Size) × Market Breadth
+    </p>
+    <ul>
+      <li>ROI is closed round-trip + redeemed PnL ÷ matched capital — unrealized doesn't count</li>
+      <li>Win rate is winning resolved positions ÷ total resolved positions</li>
+      <li>Sample size uses log scale so 1,000 trades isn't credited as 100× better than 10</li>
+      <li>Market breadth penalizes one-trick wallets that hit on a single market type</li>
+    </ul>
+
+    <h3>Anomaly detection</h3>
+    <p>High ROI alone is not "copyable." The tracker labels wallets that score high for the wrong reasons:</p>
+    <ul>
+      <li><strong>Bot</strong> — average hold time under 5 minutes, 24/7 activity pattern</li>
+      <li><strong>Insider</strong> — entries within minutes of a discrete news event, repeatedly</li>
+      <li><strong>Outlier</strong> — Z-score &gt; 4 versus the peer distribution at similar sample size</li>
+      <li><strong>Whale</strong> — entry size large enough to move the market on the fill</li>
+    </ul>
+
+    <h3>What this tool doesn't do</h3>
+    <p>The honest gaps, disclosed up front:</p>
+    <ul>
+      <li>Unrealized losses on currently open positions are not reflected in ROI</li>
+      <li>30-day window is short by design — 90-day and all-time toggles are on the roadmap</li>
+      <li>Insider detection is heuristic, not certified</li>
+      <li>There is no copy-trading execution — the tool surfaces signals, you decide what to do</li>
+    </ul>
+
+    <h2>Common questions</h2>
+
+    <h3>Should I blindly copy the #1 wallet?</h3>
+    <p>
+      No. The top of any sports leaderboard often contains bots and insiders whose strategies aren't copyable — a 99% win rate on small size is usually an inside-information player who entered seconds before the news broke. By the time you see the signal, the edge is gone. Look for high <em>Copyability Score</em> alongside raw ROI: sustained sample size, diverse markets, no anomaly flags.
+    </p>
+
+    <h3>How is this different from Polymarket's own leaderboard?</h3>
+    <p>
+      Polymarket's native leaderboard ranks by raw PnL across all categories. This tracker ranks by risk-adjusted, sample-weighted ROI on sports markets only, and labels bots, insiders, and outliers. Different tool for a different question.
+    </p>
+
+    <h3>Are you affiliated with Polymarket?</h3>
+    <p>
+      No. AutoEdge is an independent research and review directory. The tracker reads public on-chain data from Polygon. Polymarket has not endorsed or sponsored this tool, and AutoEdge does not earn affiliate revenue from Polymarket activity.
+    </p>
+
+    <h3>Is this a betting site?</h3>
+    <p>
+      No. It is a read-only analytics tool. AutoEdge does not accept deposits, does not facilitate bets, and does not take a cut of any trade. To trade, you go directly to Polymarket; this tool just helps you understand who's already there.
+    </p>
+
+    <h2>How this fits into AutoEdge</h2>
+
+    <p>
+      AutoEdge reviews automated trading and prediction-market tools across stocks, crypto, and prediction markets. The Polymarket tracker is the in-house tool for the prediction-market vertical — built because the same skepticism we bring to <a href="/reviews/crypto/">crypto bot reviews</a> applies to leaderboards that rank by raw PnL with no methodology disclosed.
+    </p>
+
+    <p>
+      Researching the broader category? See our <a href="/reviews/prediction-markets/">prediction-market bot reviews</a>, or jump to <a href="/reviews/crypto/">crypto bots</a> if that's the adjacent question you actually wanted to answer.
+    </p>
+
+    <h2>Try it</h2>
+
+    <p>
+      The leaderboard is free, public, and updates every two minutes. No signup, no paywall.
+    </p>
+
+    <p>
+      <a href="https://polyranks.io/ranking" class="tool-btn-primary">
+        Track 1,991 ranked wallets, anomaly-labeled <span aria-hidden="true">→</span>
+      </a>
+    </p>
+
+  </article>
+
+  <footer>
+    <div class="container">
+      <div class="footer-trust">
+        <span><span class="num">47</span> bots reviewed</span>
+        <span class="sep"></span>
+        <span><span class="num">1,991</span> wallets indexed</span>
+        <span class="sep"></span>
+        <span><span class="num violet">$0</span> affiliate revenue</span>
+        <span class="sep"></span>
+        <span>Free, no signup, no paywall</span>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          AutoEdge is an independent review directory and analytics tool. Not affiliated with or endorsed by Polymarket. Information provided is for research purposes only and does not constitute financial advice. Past performance does not guarantee future results.
+        </p>
+        <span>© 2026 AutoEdge</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
