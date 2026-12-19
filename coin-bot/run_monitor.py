@@ -38,8 +38,10 @@ def poll(cfg, pool):
     skewed = skew > cfg["max_fetch_skew_ms"]
     quotes = {v: r[0] for v, r in ok.items() if v != "upbit"}
     rows = cross_gaps(quotes, cfg["taker_fee_bps"]) if len(quotes) >= 2 else []
-    if "upbit" in ok and "binance" in quotes:
-        rows += kimchi_gaps(ok["upbit"][0], "binance", quotes["binance"], cfg["taker_fee_bps"])
+    # 김프 기준 해외 거래소: 설정 순서대로 처음 응답한 곳 (기본 binance → okx → bybit)
+    ref = next((v for v in cfg["usdt_venues"] if v in quotes), None)
+    if "upbit" in ok and ref:
+        rows += kimchi_gaps(ok["upbit"][0], ref, quotes[ref], cfg["taker_fee_bps"])
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for r in rows:
         r.update(time=now, skewed=skewed, fetch_skew_ms=skew)
