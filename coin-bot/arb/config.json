@@ -1,0 +1,14 @@
+{
+  "interval_seconds": 5,
+  "max_fetch_skew_ms": 800,
+  "min_net_bps": 5,
+  "usdt_venues": ["binance", "okx", "bybit"],
+  "kimchi": true,
+  "taker_fee_bps": {
+    "binance": 10,
+    "okx": 10,
+    "bybit": 10,
+    "upbit": 5
+  },
+  "_note": "수수료는 각 거래소 기본 테이커 요율 가정치입니다. 본인 등급에 맞게 바꾸세요."
+}
